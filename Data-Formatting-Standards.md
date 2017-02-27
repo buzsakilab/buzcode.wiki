@@ -8,7 +8,7 @@ Example Struct fields:
 
 # RECORDING DATA
 File naming format: fbasename.xml
-
+LoadParameters.m(https://github.com/buzsakilab/buzcode/blob/master/externalPackages/FMAToolbox/IO/LoadParameters.m)
 Example Struct fields:
 *           session: [1×1 struct]
 *       spikeGroups: [1×1 struct]
@@ -26,4 +26,4 @@ Example Struct fields:
 *            Offset: 0
 *     lfpSampleRate: 1250
 *          AnatGrps: {1×13 cell}
-*           SpkGrps: {1×13 cell}
+*           SpkGrps: {1×13 cell}``
