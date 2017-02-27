@@ -1,4 +1,5 @@
 // install git 
+
 `sudo apt-get install git-all`
 
 `git config --global user.email "you@example.com"`
@@ -9,6 +10,10 @@
 
 `git clone https://github.com/buzsakilab/buzcode`
 
+// make a new branch you'd like to add changes to
+
+`git checkout -b dev master`
+
 // move to the subdirectory you'd like to add to
 
 `cd analysis/spikes/synapticTimescaleConnectivity`
@@ -18,4 +23,4 @@
 `cd /buzcode`
 `git add -A`
 `git commit -m 'synapse detection added'
-`git push origin master`
+`git push origin dev`
