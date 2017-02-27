@@ -1,4 +1,4 @@
-General: the basic philosophy is built on Neuroscope data formatting, with supplementary .mat types, each which have a standardized format. All files pertaining to a given recording should be in a single folder called baseName.
+**General**: the basic philosophy is built on Neuroscope data formatting, with supplementary .mat types, each which have a standardized format. All files pertaining to a given recording should be in a single folder called baseName.
 
 
 # RECORDING METADATA
