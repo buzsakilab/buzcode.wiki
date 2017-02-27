@@ -26,7 +26,7 @@ Example Struct fields:
 
 # IMPLANT INFO
 Information about the implant and implanted animal/brain.  
-Question: should this be merged to metadata? I think no...  
+Question: should this be merged into metadata.session?  
 **File naming format**: fbasename.implantinfo.mat 
 
 *   subject: species, sex, age, weight
