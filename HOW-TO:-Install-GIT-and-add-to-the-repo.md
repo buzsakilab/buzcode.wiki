@@ -31,3 +31,5 @@
 // Click New pull request (upper left button)
 
 // Click Create pull request
+
+// You're all set!
