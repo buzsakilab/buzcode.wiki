@@ -35,6 +35,9 @@ Struct fields:
 *         .detectorname: name of the function used for detection
 *        .detectorparms: parameters used for detection
 
+# STATES
+Sleep (or behavioral?) state.
+**File naming format**: fbasename.statetypeName.states.mat  
 
 # POSITION/BEHAVIOURAL TRACKING
 ## LED TRACKING
