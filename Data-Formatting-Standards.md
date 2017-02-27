@@ -1,14 +1,14 @@
-* # EVENTS
-* File naming format: fbasename.eventName.event.mat
+# EVENTS
+File naming format: fbasename.eventName.event.mat
 
-* event.times (neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], [starts peaks stops])
+Example Struct fields:
+*           times: [1×1 struct] (neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], [starts peaks stops])
+*      amplitudes: [1×1 struct]
 
-* event.metadata
+# RECORDING DATA
+File naming format: fbasename.xml
 
-* # RECORDING DATA
-* File naming format: fbasename.xml
-
-* Example Struct:
+Example Struct fields:
 *           session: [1×1 struct]
 *       spikeGroups: [1×1 struct]
 *         nChannels: 128
