@@ -2,10 +2,12 @@
 File naming format: fbasename.eventName.event.mat
 
 event.times (neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], [starts peaks stops])
+
 event.metadata
 
 # RECORDING DATA
 File naming format: fbasename.xml
+
 Example Struct:
           session: [1×1 struct]
       spikeGroups: [1×1 struct]
