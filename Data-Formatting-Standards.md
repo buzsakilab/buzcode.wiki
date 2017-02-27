@@ -1,11 +1,3 @@
-# EVENTS
-File naming format: fbasename.eventName.event.mat
-
-Example Struct fields:
-*           times: neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], or [starts peaks stops]
-*      amplitudes: [Nx1 matrix]
-
-
 # RECORDING META DATA
 File naming format: fbasename.xml
 
@@ -28,4 +20,19 @@ Example Struct fields:
 *            Offset: 0
 *     lfpSampleRate: 1250
 *          AnatGrps: {1×13 cell}
-*           SpkGrps: {1×13 cell}``
+*           SpkGrps: {1×13 cell}
+
+# EVENTS
+File naming format: fbasename.eventName.event.mat
+
+Example Struct fields:
+*           times: neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], or [starts peaks stops]
+*      amplitudes: [Nx1 matrix]
+
+
+# POSITION/BEHAVIOURAL TRACKING
+## LED TRACKING
+
+## OPTITRACK/MOTIVE 3D HEAD TRACKING
+
+## MARKERLESS MOTION CAPTURE
