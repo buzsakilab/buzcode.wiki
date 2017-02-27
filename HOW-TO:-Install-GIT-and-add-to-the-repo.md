@@ -15,7 +15,7 @@ Copy the URL of the forked repository and clone it to your local machine
 `git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
 
 
-3) IF YOU WANT TO MAKE CHANGES TO CODE IN THE REPO
+3) IF YOU WANT TO MAKE CHANGES TO CODE IN THE REPO  
 Move to a directory you'd like to make changes in the forked repository
 
 `cd analysis/spikes/synapticTimescaleConnectivity/`
