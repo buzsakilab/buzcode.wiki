@@ -22,7 +22,7 @@
 
 `git add -A`
 
-`git commit -m 'synapse detection added'
+`git commit -m "synapse detection added"'
 
 `git push origin master'
 
