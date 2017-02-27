@@ -19,8 +19,11 @@
 // copy your code/directory here (Don't use lab member names, use a folder name that describes the analysis)
 
 `cd /buzcode`
+
 `git add -A`
+
 `git commit -m 'synapse detection added'
+
 `git push origin master'
 
 // Navigate to your updated repo (https://github.com/YOURGITHUBUSERNAME/buzcode)
