@@ -22,9 +22,9 @@
 
 `git add -A`
 
-`git commit -m "synapse detection added"'
+`git commit -m "synapse detection added"`
 
-`git push origin master'
+`git push origin master`
 
 // Navigate to your updated repo (https://github.com/YOURGITHUBUSERNAME/buzcode)
 
