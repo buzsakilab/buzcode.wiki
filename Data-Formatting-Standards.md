@@ -57,7 +57,7 @@ Sleep (or behavioral?) state.
 **File naming format**: fbasename.statetypeName.states.mat  
 
 # MANIPULATION
-A file format for storing experimental manipulations.
+A file format for storing experimental manipulations.  
 **File naming format**: fbasename.manipulationName.manipulation.mat  
 
 # POSITION/BEHAVIOURAL TRACKING
