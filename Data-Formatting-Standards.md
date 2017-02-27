@@ -23,7 +23,7 @@ Example Struct fields:
 *           SpkGrps: {1×13 cell}
 
 # EVENTS
-File naming format: fbasename.eventName.event.mat
+File naming format: fbasename.eventName.event.mat  
 Functions for detection and creation of .event.mats can be found here: [detectors] (https://github.com/buzsakilab/buzcode/tree/master/detectors/eventDetection)
 
 Example Struct fields:
