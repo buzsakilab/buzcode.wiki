@@ -6,7 +6,7 @@
 
 `git config --global user.name "Your Name"`
 
-2) GET THE BUZLAB REPO (code package) 
+2) GET THE BUZLAB REPO (code package)  
 Fork (press the fork button in the upper right on the buzcode github)  
 **QUESTION**: Should in-lab users fork or clone?  How do we want to manage contributors?
 
