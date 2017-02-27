@@ -45,7 +45,12 @@ Struct fields:
 Sleep (or behavioral?) state.  
 **File naming format**: fbasename.statetypeName.states.mat  
 
+# MANIPULATION
+A file format for storing experimental manipulations.
+**File naming format**: fbasename.manipulationName.manipulation.mat  
+
 # POSITION/BEHAVIOURAL TRACKING
+**File naming format**: ?????????
 ## LED TRACKING
 [Process_ConvertBasler2Pos.m](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/PositionTracking/LEDTracking/Process_ConvertBasler2Pos.m)
 ## OPTITRACK/MOTIVE 3D HEAD TRACKING
