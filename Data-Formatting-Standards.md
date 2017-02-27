@@ -64,7 +64,7 @@ A file format for storing experimental manipulations.
 **File naming format**: fbasename.manipulationName.manipulation.mat  
 
 # BEHAVIOR
-Behavior: description of behavior, and time series of important aspects of behavior (position, head direction).  The 'behavior' field is a struct with fields.  Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds.
+Behavior: description of behavior, and time series of important aspects of behavior (position, head direction).  The 'behavior' field is a struct with fields.  Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds.  
 **File naming format**: fbasename.behaviordataName.behavior.mat
 
 Possible fields:
