@@ -1,4 +1,4 @@
-install git 
+1) INSTALL GIT
 
 `sudo apt-get install git-all`
 
@@ -6,12 +6,16 @@ install git
 
 `git config --global user.name "Your Name"`
 
-Fork (press the fork button in the upper right on the buzcode github) 
+2) GET THE BUZLAB REPO (code package) 
+Fork (press the fork button in the upper right on the buzcode github)  
+**QUESTION**: Should in-lab users fork or clone?  How do we want to manage contributors?
 
 Copy the URL of the forked repository and clone it to your local machine
 
 `git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
 
+
+3) IF YOU WANT TO MAKE CHANGES TO CODE IN THE REPO
 Move to a directory you'd like to make changes in the forked repository
 
 `cd analysis/spikes/synapticTimescaleConnectivity/`
@@ -31,5 +35,6 @@ Navigate to your updated repo (https://github.com/YOURGITHUBUSERNAME/buzcode)
 Click New pull request (upper left button)
 
 Click Create pull request
+
 
 You're all set!
