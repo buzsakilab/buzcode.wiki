@@ -2,8 +2,9 @@
 File naming format: fbasename.eventName.event.mat
 
 Example Struct fields:
-*           times: [1×1 struct] neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], or [starts peaks stops]
-*      amplitudes: [1×1 struct]
+*           times: neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], or [starts peaks stops]
+*      amplitudes: [Nx1 matrix]
+
 
 # RECORDING DATA
 File naming format: fbasename.xml
