@@ -6,21 +6,23 @@
 
 `git config --global user.name "Your Name"`
 
-// move to a directory you'd like to have the buzcode repository
+// Fork (press the fork button in the upper right on the buzcode github) 
 
-`git clone https://github.com/buzsakilab/buzcode`
+// Copy the URL of the forked repository and clone it to your local machine
 
-// make a new branch you'd like to add changes to
+'git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)'
 
-`git checkout -b dev master`
+// move to a directory you'd like to make changes in the forked repository
 
-// move to the subdirectory you'd like to add to
-
-`cd analysis/spikes/synapticTimescaleConnectivity`
+`cd analysis/spikes/synapticTimescaleConnectivity/`
 
 // copy your code/directory here (Don't use lab member names, use a folder name that describes the analysis)
 
 `cd /buzcode`
 `git add -A`
 `git commit -m 'synapse detection added'
-`git push origin dev`
+`git push origin master'
+
+// Navigate to your updated repo (https://github.com/YOURGITHUBUSERNAME/buzcode)
+// Click New pull request (upper left button)
+// Click Create pull request
