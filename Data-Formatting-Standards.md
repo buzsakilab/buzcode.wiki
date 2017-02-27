@@ -7,12 +7,7 @@
 
 Example Struct fields:
 *           session: [1×1 struct]
-
-2. Another item
-⋅⋅* Unordered sub-list. 
-
-
-⋅⋅*     implantinfo: [1x1 struct]
+*     implantinfo: [1x1 struct]
 *       spikeGroups: [1×1 struct]
 *         nChannels: 128
 *             nBits: 16
