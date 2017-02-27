@@ -60,8 +60,18 @@ Sleep (or behavioral?) state.
 A file format for storing experimental manipulations.  
 **File naming format**: fbasename.manipulationName.manipulation.mat  
 
-# POSITION/BEHAVIOURAL TRACKING
-**File naming format**: ?????????
+# BEHAVIOR
+Behavior: description of behavior, and time series of important aspects of behavior (position, head direction).  The 'behavior' field is a struct with fields.  Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds.
+**File naming format**: fbasename.behaviordataName.behavior.mat
+
+Possible fields:
+*   position
+*   head_direction
+*   other_measure
+*   sample_rate: sampling rate of behavioral events
+*   description
+*   behavioral_events: important time markers
+
 ## LED TRACKING
 [Process_ConvertBasler2Pos.m](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/PositionTracking/LEDTracking/Process_ConvertBasler2Pos.m)
 ## OPTITRACK/MOTIVE 3D HEAD TRACKING
