@@ -21,6 +21,17 @@ Example Struct fields:
 *          AnatGrps: {1×13 cell}
 *           SpkGrps: {1×13 cell}
 
+# IMPLANT INFO
+Information about the implant and implanted animal/brain.  
+Question: should this be merged to metadata? I think no...  
+**File naming format**: fbasename.implantinfo.mat 
+
+*   subject: species, sex, age, weight
+*   description: what was implanted
+*   coordinates
+*   brain_region: a matrix with recording site paired with brain region (how does this compare/relate to anatomy groups?)
+
+
 # CELLINFO
 A cellinfo.mat could be a file format for storing info about recorded units. For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question is if we also want to have a specific .mat that includes the basic cellinfo such as spiketimes, waveform shape, and peakchannel.  
 **File naming format**: fbasename.cellinfoName.cellinfo.mat  
