@@ -1,21 +1,32 @@
-1) INSTALL GIT
+# 1) INSTALL GIT  
+Watch the git tutorials (link here to git tutorials?)
 
+If on linux:
 `sudo apt-get install git-all`
 
 `git config --global user.email "you@example.com"`
 
 `git config --global user.name "Your Name"`
 
-2) GET THE BUZLAB REPO (code package)  
+If on mac:
+
+If on windows:
+
+
+
+# 2) GET THE BUZLAB REPO (code package)  
 Fork (press the fork button in the upper right on the buzcode github)  
-**QUESTION**: Should in-lab users fork or clone?  How do we want to manage contributors?
+**QUESTION**: Should in-lab users fork or clone?  How do we want to manage contributors? One option: everyone forks the code as seen here.
 
 Copy the URL of the forked repository and clone it to your local machine
 
 `git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
 
 
-3) IF YOU WANT TO MAKE CHANGES TO CODE IN THE REPO  
+# 3) HOW TO UPDATE TO THE LATEST VERSION OF THE REPO
+
+
+# 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE REPO  
 Move to a directory you'd like to make changes in the forked repository
 
 `cd analysis/spikes/synapticTimescaleConnectivity/`
