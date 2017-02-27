@@ -24,6 +24,7 @@ Example Struct fields:
 
 # EVENTS
 File naming format: fbasename.eventName.event.mat
+Functions for detection and creation of .event.mats can be found here: [detectors] (https://github.com/buzsakilab/buzcode/tree/master/detectors/eventDetection)
 
 Example Struct fields:
 *           times: neuroscope compatible matrix with 1-3 columns [timestamps], [starts stops], or [starts peaks stops]
