@@ -10,7 +10,7 @@ Fork (press the fork button in the upper right on the buzcode github)
 
 Copy the URL of the forked repository and clone it to your local machine
 
-'git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)'
+`git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
 
 Move to a directory you'd like to make changes in the forked repository
 
