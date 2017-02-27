@@ -1,3 +1,5 @@
+Welcome to the buzcode git repo! This is your one-stop-shop for all Buzsaki lab code. 
+
 # 1) INSTALL GIT  
 Watch the git tutorials (link here to git tutorials?)
 
