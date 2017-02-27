@@ -57,7 +57,7 @@ Struct fields:
 *        .detectorparms: parameters used for detection
 
 # STATES
-Physiological (or behavioral?) state.  i.e. sleep state
+Physiological (or behavioral?) state.  i.e. sleep state  
 **File naming format**: fbasename.statetypeName.states.mat  
 
 # MANIPULATION
