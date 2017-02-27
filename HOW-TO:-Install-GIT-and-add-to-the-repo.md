@@ -24,5 +24,7 @@
 `git push origin master'
 
 // Navigate to your updated repo (https://github.com/YOURGITHUBUSERNAME/buzcode)
+
 // Click New pull request (upper left button)
+
 // Click Create pull request
