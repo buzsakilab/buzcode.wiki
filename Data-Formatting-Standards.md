@@ -118,13 +118,12 @@ An .event.mat is a file format for storing times and info about detected events.
 _Functions for detection and creation of .event.mats can be found here_: [detectors] (https://github.com/buzsakilab/buzcode/tree/master/detectors/eventDetection)  
 
 
-Struct fields:  
-(required)
+Struct fields (required):  
 *           times: (required) neuroscope compatible matrix with 1-3 columns - [timestamps], [starts stops], or [starts peaks stops]
 *      detectionchannel: single number or ?vector?... or other different specifier of location
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
-*        .detectorparms: parameters used for detection
+*        .detectorparms: parameters used for detection  
 (examples of optional event-specific fields)  
 *      amplitudes: [Nx1 matrix]
 *     frequencies: [Nx1 matrix]
