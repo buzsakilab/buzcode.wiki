@@ -92,6 +92,7 @@ Temporal states with starts and stops. A class of information based on having a 
 **File naming format**: fbasename.statetypeName.states.mat  
 Category:
 * statetypename - Type of state: sleepwake, movement, ripples, spindles, thetastates, drinking
+
 Subcategories under "states" field specified above:
 * LabeledStateTimes: 
    * Labeled structure with labeled fields.  Field labels are names of substates
@@ -99,8 +100,8 @@ Subcategories under "states" field specified above:
        Under each labeled named state subtype
        * StateTimes: [Nx2 array] start:stop in seconds
        * ?Else
-* Detector
-* Detector details
+* DetectorName
+* DetectorParameters
 
 Needs: onset/offset times for each states. vector format readable by TheStateEditor. metadata about state detection parameters.
 
