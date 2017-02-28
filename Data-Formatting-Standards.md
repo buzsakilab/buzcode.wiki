@@ -5,8 +5,8 @@
 - SESSION INFO
 - CELLINFO
 - LFP
-- EVENTS
-- STATES
+- [EVENTS](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#events)
+- [STATES](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#states)
 - MANIPULATION
 - BEHAVIOR
 
