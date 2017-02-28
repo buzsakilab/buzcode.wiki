@@ -1,16 +1,37 @@
 **General**: the basic philosophy is built on Neuroscope data formatting, with supplementary .mat types for commonly used data types, each which have a standardized format as outlined in this document. All files pertaining to a given recording should be in a single self-contained folder called baseName. For example, /recording7/recording7.ripples.events.mat will be a file containing information about ripples from recording in the .events format and /recording7/recording7.xml is the metadata about that recording session.
 
 
-# RECORDING METADATA
+# ANIMAL METADATA
 This is the most general category including all information that is valid for the whole experiment (i.e. animal).  
 **File naming format**: baseName.recordingMetadata.mat  
 ?? Do we want this to be a .mat variable or a txt? How about an .xml? 
  
 Information about the implant and implanted animal/brain.  
-*   subject: species, sex, age, weight
-*   description: probe type, geometry
-*   coordinates of probes at implantation
-*   target anatomical regions per probe 
+*   Species
+*   Strain
+*   Sex
+*   Age
+*   Weight
+*   GeneticLine
+*   VirusInjection type
+*   VirusCoordinates(AP,ML,DV)
+*   VirusInjectionDate
+*   SurgeryDate
+*   Probes
+    * Type
+    * Orientation
+    * APCoordinate
+    * MLCooridate
+    * APAngle
+    * MLAngle
+    * DepthFromSurface
+*   TargetAnatomy
+*   Anesthesia
+*   Analgesics
+*   Antibiotics
+*   SurgicalComplications
+*   SurgicalNotes
+
 
 # SESSION INFO
 This structure will contain information that is specific for a given session.  
