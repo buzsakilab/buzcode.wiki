@@ -119,14 +119,17 @@ _Functions for detection and creation of .event.mats can be found here_: [detect
 
 
 Struct fields:  
+(required)
 *           times: (required) neuroscope compatible matrix with 1-3 columns - [timestamps], [starts stops], or [starts peaks stops]
-*      amplitudes: [Nx1 matrix]
-*     frequencies: [Nx1 matrix]
-*       durations: [Nx1 matrix]
 *      detectionchannel: single number or ?vector?... or other different specifier of location
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
 *        .detectorparms: parameters used for detection
+(examples of optional event-specific fields)
+*      amplitudes: [Nx1 matrix]
+*     frequencies: [Nx1 matrix]
+*       durations: [Nx1 matrix]
+
 
 # STATES
 Temporal states with starts and stops. A class of information based on having a specific duration.  Examples might be sleep/wake states, oscillatory states (ie based on power), running states, exploration states, consummatory states....
