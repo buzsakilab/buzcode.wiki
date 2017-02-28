@@ -57,12 +57,14 @@ Example Struct fields:
 *             Class: Arbitrary, flexible category per user.  
 *          Promoter: ie based on optogenetic tagging response
 *    SynapticEffect: E or I.  Based on short timescale CCGs
-*    MeanFiringRate: 16
+*    MeanFiringRate: Hz, Over whole recording
 *    ReceptiveField: Ie Orientation, Place, Movement, Color, none
-*    WakeFiringRate: 'DT2_rPPC_rCCG_3540um_1288um_20160227_160227_121226'
-*    NREMFiringRate: 50
-*     REMFiringRate: 13
-* MicroarousalFiringRate: 
+*    WakeFiringRate: Hz
+*    NREMFiringRate: Hz
+*     REMFiringRate: Hz
+* MicroarousalFiringRate: Hz
+*  RippleModulation: Ratio of ripple firing rate to baseline firing rate
+* So many others
 
 # EVENTS
 An event.mat is a file format for storing times and info about detected events.  
