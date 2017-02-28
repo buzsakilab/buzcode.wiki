@@ -125,7 +125,7 @@ Struct fields:
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
 *        .detectorparms: parameters used for detection
-(examples of optional event-specific fields)
+(examples of optional event-specific fields)  
 *      amplitudes: [Nx1 matrix]
 *     frequencies: [Nx1 matrix]
 *       durations: [Nx1 matrix]
