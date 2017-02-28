@@ -37,12 +37,14 @@ Copy the URL of the forked repository and clone it to your local machine
 
 `git merge upstream/master`
 
-# 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE REPO  
+`git push origin/master`
+
+# 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
 Move to a directory you'd like to make changes in the forked repository
 
 `cd analysis/spikes/synapticTimescaleConnectivity/`
 
-Copy your code/directory here (Don't use lab member names, use a folder name that describes the analysis)
+Copy your code or make changes here (Don't use lab member names, use a folder name that describes the analysis)
 
 `cd /buzcode`
 
@@ -52,7 +54,7 @@ Copy your code/directory here (Don't use lab member names, use a folder name tha
 
 `git push origin master`
 
-Navigate to the original buzsakilab repo (https://github.com/buzsakilab/buzcode)
+Navigate to the original buzsakilab repo in a web browser (https://github.com/buzsakilab/buzcode)
 
 Click "New pull request" (upper left button)
 
