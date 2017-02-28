@@ -85,6 +85,8 @@ Struct fields:
 Physiological (or behavioral?) state.  i.e. sleep state  
 **File naming format**: fbasename.statetypeName.states.mat  
 
+Needs: onset/offset times for each states. vector format readable by TheStateEditor. metadata about state detection parameters.
+
 # MANIPULATION
 A file format for storing experimental manipulations.  
 **File naming format**: fbasename.manipulationName.manipulation.mat  
