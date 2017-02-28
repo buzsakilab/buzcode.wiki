@@ -116,6 +116,7 @@ Behavior: description of behavior, and time series of important aspects of behav
 Possible fields:
 *   position
 *   head_direction
+*   velocity (including angle relative to forward and speed)
 *   other_measure
 *   sample_rate: sampling rate of behavioral events
 *   description
