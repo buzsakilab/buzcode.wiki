@@ -4,7 +4,6 @@
 # ANIMAL METADATA
 This is the most general category including all information that is valid for the whole experiment (i.e. animal).  
 **File naming format**: baseName.recordingMetadata.mat  
-?? Do we want this to be a .mat variable or a txt? How about an .xml? 
  
 Information about the implant and implanted animal/brain.  
 *   Species
