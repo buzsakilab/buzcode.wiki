@@ -37,8 +37,10 @@ Example Struct fields:
 *     lfpSampleRate: 1250
 *          AnatGrps: {1×13 cell}
 *           SpkGrps: {1×13 cell}
+*       BadChannels: vector of channels not to use for clustering, LFP analyses
 
 ?? AnatGrps and SpkGrps may be redundant categories with the new clustering pipelines
+   - Yes.  However SpkGrps is one way to handle bad channels (ie take them out of those and then cluster).  So if we don't use that we should think about other ways of handling bad channels.  Do we have a bad channels cell above?
 
 # CELLINFO
 A cellinfo.mat could be a file format for storing info about recorded units. For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question is if we also want to have a specific .mat that includes the basic cellinfo such as spiketimes, waveform shape, and peakchannel.  
@@ -65,7 +67,7 @@ Example Struct fields:
 *     REMFiringRate: Hz
 * MicroarousalFiringRate: Hz
 *  RippleModulation: Ratio of ripple firing rate to baseline firing rate
-* So many others
+* So many others... we can think of this as something each user can add to - ie theta modulation depth etc etc
 
 # EVENTS
 An event.mat is a file format for storing times and info about detected events.  
