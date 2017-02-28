@@ -19,6 +19,9 @@ Information about the implant and implanted animal/brain.
 *   SurgeryDate
 *   Probes
     * Type
+    * SiteSpatialLayout
+    * SiteSizesInUm
+    * Impedances
     * Orientation
     * APCoordinate
     * MLCooridate
