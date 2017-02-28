@@ -43,11 +43,11 @@ Copy your code/directory here (Don't use lab member names, use a folder name tha
 
 `git push origin master`
 
-Navigate to your updated repo (https://github.com/YOURGITHUBUSERNAME/buzcode)
+Navigate to the original buzsakilab repo (https://github.com/buzsakilab/buzcode)
 
-Click New pull request (upper left button)
+Click "New pull request" (upper left button)
 
-Click Create pull request
+You should see your forked version and the buzsaki lab repositories.  Click "Create pull request"
 
 
 You're all set!
