@@ -45,6 +45,25 @@ A cellinfo.mat could be a file format for storing info about recorded units. For
 
 **Conventions**: all cells should have associated with them a cellNum that is used to reference that cell in every cellinfo.mat. The cellNum is the number of that cell in Neuroscope. The reason for this is that neuroscope format is 0-indexed, so we shouldn't just use column index and hope that everything is OK with converting 0-index to 1-indexing.
 
+
+Example Struct fields:
+*      SpikeGroupID: Which spike group it came from
+*        MaxChannel: Channel of max waveform
+*       PeakVoltage: Voltage of peak of max waveform, including +/- sign
+*  PeakToTroughTime: Measured on average waveform
+*  WaveletFrequency: From Stark et al 2013, verified on opto-tagged units
+*            LRatio: Clustering quality metric
+* IsolationDistance: Isolation quality metric
+*             Class: Arbitrary, flexible category per user.  
+*          Promoter: ie based on optogenetic tagging response
+*    SynapticEffect: E or I.  Based on short timescale CCGs
+*    MeanFiringRate: 16
+*    ReceptiveField: Ie Orientation, Place, Movement, Color, none
+*    WakeFiringRate: 'DT2_rPPC_rCCG_3540um_1288um_20160227_160227_121226'
+*    NREMFiringRate: 50
+*     REMFiringRate: 13
+* MicroarousalFiringRate: 
+
 # EVENTS
 An event.mat is a file format for storing times and info about detected events.  
 **File naming format**: fbasename.eventName.event.mat  
