@@ -130,7 +130,7 @@ Struct fields (required):
 
 
 # STATES
-A data format for holding multiple temporal states with starts and stops. A .states.mat file has within it a single struct: statetypeName.  Examples might be sleep/wake states, oscillatory states (ie based on power), running states, exploration states, consummatory states....  
+A data format for holding multiple temporal states with starts and stops. A .states.mat file has within it a single struct: statetypeName.  Examples might be sleep/wake states, behavioral states....  
 **File naming format**: fbasename.statetypeName.states.mat  
 
 Struct fields (required):  
