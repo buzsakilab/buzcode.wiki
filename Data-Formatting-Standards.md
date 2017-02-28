@@ -103,7 +103,7 @@ Example Struct fields:
 * So many others... we can think of this as something each user can add to - ie theta modulation depth etc etc
 
 # LFP
-The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscope. However, a .lfp.mat file format is also available for storage of LFP from select channels or processed LFP data.  For example, storing the wavelet spectrum. The .lfp.mat has within it a single struct called lfpprocessName. 
+The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscope. However, a .lfp.mat file format is also available for storage of LFP from select channels or processed LFP data.  For example, storing the wavelet spectrum. The .lfp.mat has within it a single struct called lfpprocessName.  
 **File naming format**: fbasename.lfpprocessName.lfp.mat  
 
 Struct fields:
