@@ -79,6 +79,9 @@ _Functions for detection and creation of .event.mats can be found here_: [detect
 Struct fields:  
 *           times: (required) neuroscope compatible matrix with 1-3 columns - [timestamps], [starts stops], or [starts peaks stops]
 *      amplitudes: [Nx1 matrix]
+*     frequencies: [Nx1 matrix]
+*       durations: [Nx1 matrix]
+*      detectionchannel: single number or ?vector?... or other different specifier of location
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
 *        .detectorparms: parameters used for detection
@@ -86,6 +89,7 @@ Struct fields:
 # STATES
 Physiological (or behavioral?) state.  i.e. sleep state  
 **File naming format**: fbasename.statetypeName.states.mat  
+*        .detectorparms: parameters used for detection
 
 Needs: onset/offset times for each states. vector format readable by TheStateEditor. metadata about state detection parameters.
 
