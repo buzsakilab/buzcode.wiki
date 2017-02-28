@@ -1,6 +1,14 @@
 **General**: the basic philosophy is built on Neuroscope data formatting, with supplementary .mat types for commonly used data types, each which have a standardized format as outlined in this document. All files pertaining to a given recording should be in a single self-contained folder called baseName. For example, /recording7/recording7.ripples.events.mat will be a file containing information about ripples from recording in the .events format and /recording7/recording7.xml is the metadata about that recording session. As you (inevitably) run into data types that don't really fit into any of these boxes, please consult the #code-development channel at buzsakilab.slack.com/messages/code-development/, and add the necessary format/standards.
 
-**Table of Contents**
+**Table of Contents: Mat**
+- ANIMAL METADATA
+- SESSION INFO
+- CELLINFO
+- LFP
+- EVENTS
+- STATES
+- MANIPULATION
+- BEHAVIOR
 
 
 # ANIMAL METADATA
