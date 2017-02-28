@@ -21,7 +21,7 @@ Information about the implant and implanted animal/brain.
     * SiteSpatialLayout
     * SiteSizesInUm
     * Impedances
-    * Orientation
+    * OrientationOfProbe (not sure best way to do this)
     * APCoordinate
     * MLCooridate
     * APAngle
