@@ -87,9 +87,20 @@ Struct fields:
 *        .detectorparms: parameters used for detection
 
 # STATES
-Physiological (or behavioral?) state.  i.e. sleep state  
+Temporal states with starts and stops. A class of information based on having a specific duration.  Examples might be sleep/wake states, oscillatory states (ie based on power), running states, exploration states, consummatory states....
+ 
 **File naming format**: fbasename.statetypeName.states.mat  
-*        .detectorparms: parameters used for detection
+Category:
+* statetypename - Type of state: sleepwake, movement, ripples, spindles, thetastates, drinking
+Subcategories under "states" field specified above:
+* LabeledStateTimes: 
+   * Labeled structure with labeled fields.  Field labels are names of substates
+          - Ie fields of Wake, REM, NREM, Microarousal.  Or HighTheta, LowTheta.  Or Ripple.
+       Under each labeled named state subtype
+       * StateTimes: [Nx2 array] start:stop in seconds
+       * ?Else
+* Detector
+* Detector details
 
 Needs: onset/offset times for each states. vector format readable by TheStateEditor. metadata about state detection parameters.
 
