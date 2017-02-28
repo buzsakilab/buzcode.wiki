@@ -4,6 +4,7 @@ Welcome to the buzcode git repo, your one-stop-shop for all Buzsaki lab code! Th
 Watch the git tutorials (link here to git tutorials?)
 
 If on linux:
+
 `sudo apt-get install git-all`
 
 `git config --global user.email "you@example.com"`
@@ -18,15 +19,23 @@ If on windows:
 
 # 2) GET THE BUZLAB REPO (code package)  
 Fork (press the fork button in the upper right on the buzcode github)  
-**QUESTION**: Should in-lab users fork or clone?  How do we want to manage contributors? One option: everyone forks the code as seen here.
 
 Copy the URL of the forked repository and clone it to your local machine
 
 `git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
 
 
-# 3) HOW TO UPDATE TO THE LATEST VERSION OF THE REPO
+# 3) HOW TO UPDATE YOUR FORKED REPO TO THE LATEST VERSION ON BUZSAKILAB/BUZCODE
 
+`cd /yourlocalcopy/buzcode`
+
+`git remote add upstream https://github.com/buzsakilab/buzcode`
+
+`git fetch upstream`
+
+`git checkout master`
+
+`git merge upstream/master`
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE REPO  
 Move to a directory you'd like to make changes in the forked repository
