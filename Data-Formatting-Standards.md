@@ -120,7 +120,6 @@ _Functions for detection and creation of .event.mats can be found here_: [detect
 
 Struct fields (required):  
 *           times: (required) neuroscope compatible matrix with 1-3 columns - [timestamps], [starts stops], or [starts peaks stops]
-*      detectionchannel: single number or ?vector?... or other different specifier of location
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
 *        .detectorparms: parameters used for detection  
@@ -131,23 +130,16 @@ Struct fields (required):
 
 
 # STATES
-Temporal states with starts and stops. A class of information based on having a specific duration.  Examples might be sleep/wake states, oscillatory states (ie based on power), running states, exploration states, consummatory states....
- 
+A data format for holding multiple temporal states with starts and stops. A .states.mat file has within it a single struct: statetypeName.  Examples might be sleep/wake states, oscillatory states (ie based on power), running states, exploration states, consummatory states....  
 **File naming format**: fbasename.statetypeName.states.mat  
-Category:
-* statetypename - Type of state: sleepwake, movement, ripples, spindles, thetastates, drinking
 
-Subcategories under "states" field specified above:
-* LabeledStateTimes: 
-   * Labeled structure with labeled fields.  Field labels are names of substates
-          - Ie fields of Wake, REM, NREM, Microarousal.  Or HighTheta, LowTheta.  Or Ripple.
-       Under each labeled named state subtype
-       * StateTimes: [Nx2 array] start:stop in seconds
-       * ?Else
-* DetectorName
-* DetectorParameters
-
-Needs: onset/offset times for each states. vector format readable by TheStateEditor. metadata about state detection parameters.
+Struct fields (required):  
+*           ints: a structure containing stop/start times for each state. For example: SleepState.ints.REM will be a [N x 2] array of start and stop times of all REM epochs and SleepState.ints.NREM will be a [N x 2] array of start and stop times of all NREM epochs  
+*    detectorinfo: substructure with information about the detection method
+*         .detectorname: name of the function used for detection
+*        .detectorparms: parameters used for detection  
+(Other statetype-specific fields can be added as appropriate)  
+**Question**: what format is needed for The StateEditor?
 
 # MANIPULATION
 A file format for storing experimental manipulations.  
