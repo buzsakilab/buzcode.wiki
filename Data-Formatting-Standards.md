@@ -1,4 +1,4 @@
-**General**: the basic philosophy is built on Neuroscope data formatting, with supplementary .mat types for commonly used data types, each which have a standardized format as outlined in this document. All files pertaining to a given recording should be in a single folder called baseName. For example, /recording7/recording7.ripples.events.mat will be a file containing information about ripples from recording in the .events format.
+**General**: the basic philosophy is built on Neuroscope data formatting, with supplementary .mat types for commonly used data types, each which have a standardized format as outlined in this document. All files pertaining to a given recording should be in a single self-contained folder called baseName. For example, /recording7/recording7.ripples.events.mat will be a file containing information about ripples from recording in the .events format.
 
 
 # RECORDING METADATA
