@@ -83,7 +83,7 @@ A .cellinfo.mat could be a file format for storing info about recorded units. Fo
 
 Struct Fields (Required):
 * CellID
-* 
+* ???
 
 Example Struct fields:
 *      SpikeGroupID: Which spike group it came from
