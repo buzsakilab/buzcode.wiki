@@ -82,7 +82,8 @@ A .cellinfo.mat could be a file format for storing info about recorded units. Fo
 **Conventions**: all cells should have associated with them a cellNum that is used to reference that cell in every cellinfo.mat. The cellNum is the number of that cell in Neuroscope. The reason for this is that neuroscope format is 0-indexed, so we shouldn't just use column index and hope that everything is OK with converting 0-index to 1-indexing.
 
 Struct Fields (Required):
-* ?????
+* CellID
+* 
 
 Example Struct fields:
 *      SpikeGroupID: Which spike group it came from
