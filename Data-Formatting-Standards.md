@@ -79,7 +79,8 @@ Example Struct fields:
    - Yes.  However SpkGrps is one way to handle bad channels (ie take them out of those and then cluster).  So if we don't use that we should think about other ways of handling bad channels.  Do we have a bad channels cell above?
 
 # CELLINFO
-A .cellinfo.mat could be a file format for storing info about recorded units. For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question is if we also want to have a specific .mat that includes the basic cellinfo such as spiketimes, waveform shape, and peakchannel.  
+A .cellinfo.mat is a file format for storing info about recorded units.  
+For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question is if we also want to have a specific .mat that includes the basic cellinfo such as spiketimes, waveform shape, and peakchannel.  
 **File naming format**: fbasename.cellinfoName.cellinfo.mat  
 
 **Conventions**: all cells should have associated with them a cellNum that is used to reference that cell in every cellinfo.mat. The cellNum is the number of that cell in Neuroscope. The reason for this is that neuroscope format is 0-indexed, so we shouldn't just use column index and hope that everything is OK with converting 0-index to 1-indexing.
@@ -109,7 +110,7 @@ Example Struct fields:
 * So many others... we can think of this as something each user can add to - ie theta modulation depth etc etc
 
 # LFP
-The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscope. However, a .lfp.mat file format is also available for storage of LFP from select channels or processed LFP data.  For example, storing the wavelet spectrum. The .lfp.mat has within it a single struct called lfpprocessName.  
+The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscope. However, a .lfp.mat file format is also available for storage of LFP from select channels or processed LFP data.  For example, storing the wavelet spectrum or storing a copy of a single channel commonly used for analyses with artifacts removed. The .lfp.mat has within it a single struct called lfpprocessName.  
 **File naming format**: fbasename.lfpprocessName.lfp.mat  
 
 Struct fields:
