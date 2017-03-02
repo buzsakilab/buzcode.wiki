@@ -3,7 +3,7 @@
 **Table of Contents: Mat**
 - [ANIMAL METADATA](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#animal-metadata)
 - [SESSION INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#session-info)
-- CELLINFO
+- [CELLINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#cellinfo)
 - [LFP](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#lfp)
 - [EVENTS](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#events)
 - [STATES](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#states)
