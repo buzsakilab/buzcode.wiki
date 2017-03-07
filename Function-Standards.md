@@ -1,3 +1,21 @@
+DEFAULT FILE HEADER
+
+% USAGE
+
+% INPUTS
+
+
+% OUTPUTS
+
+% HELP
+
+
+% SWITCHING BEHAVIOR (input args vs folder paths)
+
+
+
+
+
 Analysis function types:  
 Detectors (i.e. DetectRipples)  
 Workspace functions (i.e. WaveSpec)  
