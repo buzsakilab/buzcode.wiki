@@ -6,3 +6,7 @@ Welcome to the buzcode wiki!
 
 # Getting started  
 [Install the repo](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo)
+
+# Standards
+[Database Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards)  
+[Function Code Standards](https://github.com/buzsakilab/buzcode/wiki/Function-Standards)  
