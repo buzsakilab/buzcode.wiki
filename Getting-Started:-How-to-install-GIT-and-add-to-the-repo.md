@@ -1,7 +1,7 @@
 Welcome to the buzcode git repo, your one-stop-shop for all Buzsaki lab code! This document explains how to install the code package and the lab practices for editing lab code (if you so desire). If you have any questions and for all discussion pertaining to the code in this package, please join the #code-development channel at buzsakilab.slack.com/messages/code-development/
 
 # 1) INSTALL GIT  
-Watch the git tutorials (link here to git tutorials?)
+Check out the [git tutorials](https://guides.github.com)!
 
 If on linux:
 
