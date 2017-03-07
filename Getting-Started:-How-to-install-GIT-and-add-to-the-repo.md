@@ -12,7 +12,7 @@ If on linux:
 `git config --global user.name "Your Name"`
 
 If on mac:  
-Get the GitHub Desktop app
+Get the [GitHub Desktop app](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo)
 
 If on windows:
 
