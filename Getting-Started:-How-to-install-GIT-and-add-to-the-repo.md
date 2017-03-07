@@ -12,7 +12,7 @@ If on linux:
 `git config --global user.name "Your Name"`
 
 If on mac:  
-1) Get the [GitHub Desktop app](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo)
+1) Get the [GitHub Desktop app](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo).  
 2) On the [buzcode repository](https://github.com/buzsakilab/buzcode), click "Clone or Download", then "Open in desktop".
 
 If on windows:
