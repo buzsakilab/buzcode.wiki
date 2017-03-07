@@ -11,7 +11,8 @@ If on linux:
 
 `git config --global user.name "Your Name"`
 
-If on mac:
+If on mac:  
+Get the GitHub Desktop app
 
 If on windows:
 
