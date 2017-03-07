@@ -5,7 +5,8 @@ Welcome to the buzcode wiki!
 **IMPORTANT**: everything is under collective development by the lab. This wiki is the only mode of documentation, so please make sure to refer to this this wiki for best practices/standards, and document here as we develop them.
 
 # Getting started  
-[Install the repo](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo)
+[Install the repo](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo)  
+[Contributing to the repo](https://github.com/buzsakilab/buzcode/wiki/Contribution-Guidelines)  
 
 # Standards
 [Database Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards)  
