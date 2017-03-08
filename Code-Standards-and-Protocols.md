@@ -30,4 +30,6 @@ DEFAULT FILE HEADER (Documentation)
 # Protocol on modifying toolbox functions
 Option 1: Maintain FMA toolbox compatibility - never break backwards compatibility on an FMA function. If modifying FMA function in a way that breaks backwards compatibility, rename the function. ex. FindRipples_bz.
 
-Option 2: Keep FMA in the repository and change functions one by one, as you use the toolbox, every time you use an FMA function that has not been modified to take buzcode formatting, update it to take buzcode formatting. Alternatively, remove FMA completely, add functions back (buzcode compatible) as used/needed/updated.  
+Option 2: Keep FMA in the repository and change functions one by one, as you use the toolbox, every time you use an FMA function that has not been modified to take buzcode formatting, update it to take buzcode formatting. 
+
+Option 3: Remove FMA completely, add functions back (buzcode compatible) as used/needed/updated.  
