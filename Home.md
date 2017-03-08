@@ -10,4 +10,4 @@ This wiki is the only mode of documentation, so please make sure to refer to thi
 
 # Standards
 [Database Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards)  
-[Function Code Standards](https://github.com/buzsakilab/buzcode/wiki/Function-Standards)  
+[Code Standards and Protocols](https://github.com/buzsakilab/buzcode/wiki/Code-Standards-and-Protocols) 
