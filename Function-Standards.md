@@ -26,3 +26,5 @@ DEFAULT FILE HEADER
 
 % SWITCHING BEHAVIOR (input args vs folder paths)
 
+
+# Protocol on modifying toolbox functions
