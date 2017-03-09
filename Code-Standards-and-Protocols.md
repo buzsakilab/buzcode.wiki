@@ -1,4 +1,4 @@
-Functions in this toolbox should be named bzFunctionName(), the bz* indicates it is a function that is compatible with our [Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Code-Standards-and-Protocols#formatting-standards)
+Functions in this toolbox should be named bzFunctionName(), the bz* indicates it is a function that is compatible with our [Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Code-Standards-and-Protocols#formatting-standards).  When adding a function to the repository, please also add its name and a brief description to the respective Contents.txt file within that directory
 
 ANALYSIS FUNCTION TYPES:  
 Detectors (i.e. bzDetectRipples)  
