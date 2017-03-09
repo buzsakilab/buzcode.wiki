@@ -81,7 +81,7 @@ Example Struct fields:
 
 
 # SPIKE TIMES
-An open question at the moment is how to store spike times and the info from clu/res/fet files. Two options are NWB format vs .mat (in a cellinfo package?).
+An open question at the moment is how to store spike times and the info from clu/res/fet files. Two options are NWB format vs .mat (in a baseName.spiketimes.cellinfo.mat package?).
 
 
 # CELLINFO
