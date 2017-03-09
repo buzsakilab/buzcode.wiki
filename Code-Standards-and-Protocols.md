@@ -2,8 +2,7 @@ Functions in this toolbox should be named bzFunctionName(), the bz* indicates it
 
 ANALYSIS FUNCTION TYPES:  
 Detectors (i.e. bzDetectRipples)  
-
-   Workspace functions (i.e. bzWaveSpec)  
+Workspace functions (i.e. bzWaveSpec)  
 ...
 
 
@@ -17,23 +16,15 @@ How to include input parms? Second input?
 
 **All** functions should be able to take variables from the workspace as inputs. Additionally, a switch/case can be used to pass a folder path (basepath) as the first argument and variables can be loaded from that folder.  An example: 
 
-`if isstr(varargin{1})  % if first arg is basepath`
-    addRequired(p,'basepath',@isstr)
-
+`if isstr(varargin{1})  % if first arg is basepath
+___addRequired(p,'basepath',@isstr)
     addRequired(p,'channel',@isnumeric)
-
     parse(p,varargin{:})
-
     xmlfile = dir([p.Results.basepath '/*xml']);
-
     params = bzLoadParameters([p.Results.basepath '/' xmlfile.name]);
-
     lfp = bzLoadFLP(p.Results.channel);
-
 elseif isnumeric(varargin{1}) % if first arg is filtered LFP
-
     lfp = varargin{1};
-
 end`
 
 DEFAULT FILE HEADER (Documentation)
