@@ -1,6 +1,8 @@
+Functions should be named bzFunctionName()
+
 ANALYSIS FUNCTION TYPES:  
-Detectors (i.e. DetectRipples)  
-Workspace functions (i.e. WaveSpec)  
+Detectors (i.e. bzDetectRipples)  
+Workspace functions (i.e. bzWaveSpec)  
 ...
 
 
