@@ -18,7 +18,7 @@ How to include input parms? Second input?
 
 `if isstr(varargin{1})  % if first arg is basepath
 ___addRequired(p,'basepath',@isstr)
-    addRequired(p,'channel',@isnumeric)
+   addRequired(p,'channel',@isnumeric)
     parse(p,varargin{:})
     xmlfile = dir([p.Results.basepath '/*xml']);
     params = bzLoadParameters([p.Results.basepath '/' xmlfile.name]);
