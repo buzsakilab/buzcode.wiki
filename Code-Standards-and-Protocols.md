@@ -1,4 +1,4 @@
-Functions should be named bzFunctionName()
+Functions in this toolbox should be named bzFunctionName()
 
 ANALYSIS FUNCTION TYPES:  
 Detectors (i.e. bzDetectRipples)  
