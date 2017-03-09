@@ -6,7 +6,7 @@ Detectors (i.e. bzDetectRipples)
 <!--
 .tab { margin-left: 40px; }
 -->
-</style>Workspace functions (i.e. bzWaveSpec)  
+</style> Workspace functions (i.e. bzWaveSpec)  
 ...
 
 
