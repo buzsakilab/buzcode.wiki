@@ -81,6 +81,7 @@ Example Struct fields:
 
 
 # SPIKE TIMES
+An open question at the moment is how to store spike times and the info from clu/res/fet files. Two options are NWB format vs .mat (in a cellinfo package?).
 
 
 # CELLINFO
@@ -133,7 +134,7 @@ _Functions for detection and creation of .event.mats can be found here_: [detect
 
 
 Struct fields (required):  
-*           times: (required) neuroscope compatible matrix with 1-3 columns - [timestamps], [starts stops], or [starts peaks stops]
+*           times: (required) neuroscope compatible matrix with 1-2 columns - [timestamps] or [starts stops]
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
 *        .detectorparms: parameters used for detection  
