@@ -2,11 +2,7 @@ Functions in this toolbox should be named bzFunctionName(), the bz* indicates it
 
 ANALYSIS FUNCTION TYPES:  
 Detectors (i.e. bzDetectRipples)  
-<style type="text/css">
-<!--
-.tab { margin-left: 40px; }
--->
-</style> Workspace functions (i.e. bzWaveSpec)  
+   Workspace functions (i.e. bzWaveSpec)  
 ...
 
 
