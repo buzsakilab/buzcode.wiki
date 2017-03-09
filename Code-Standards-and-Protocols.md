@@ -25,7 +25,7 @@ How to include input parms? Second input?
     lfp = bzLoadFLP(p.Results.channel);
 elseif isnumeric(varargin{1}) % if first arg is filtered LFP
     lfp = varargin{1};
-end'
+end`
 
 DEFAULT FILE HEADER (Documentation)
 
