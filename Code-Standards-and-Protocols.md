@@ -2,6 +2,7 @@ Functions in this toolbox should be named bzFunctionName(), the bz* indicates it
 
 ANALYSIS FUNCTION TYPES:  
 Detectors (i.e. bzDetectRipples)  
+
    Workspace functions (i.e. bzWaveSpec)  
 ...
 
