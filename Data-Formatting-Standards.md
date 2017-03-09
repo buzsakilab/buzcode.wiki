@@ -78,6 +78,10 @@ Example Struct fields:
 ?? AnatGrps and SpkGrps may be redundant categories with the new clustering pipelines
    - Yes.  However SpkGrps is one way to handle bad channels (ie take them out of those and then cluster).  So if we don't use that we should think about other ways of handling bad channels.  Do we have a bad channels cell above?
 
+
+# SPIKE TIMES
+
+
 # CELLINFO
 A .cellinfo.mat is a file format for storing info about recorded units.  
 For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question is if we also want to have a specific .mat that includes the basic cellinfo such as spiketimes, waveform shape, and peakchannel.  
@@ -109,7 +113,7 @@ Example Struct fields:
 *  RippleModulation: Ratio of ripple firing rate to baseline firing rate
 * So many others... we can think of this as something each user can add to - ie theta modulation depth etc etc
 
-# SPIKE TIMES
+
 
 # LFP
 The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscope. However, a .lfp.mat file format is also available for storage of LFP from select channels or processed LFP data.  For example, storing the wavelet spectrum or storing a copy of a single channel commonly used for analyses with artifacts removed. The .lfp.mat has within it a single struct called lfpprocessName.  
