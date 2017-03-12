@@ -12,7 +12,7 @@ As you (inevitably) run into data types that don't really fit into any of these 
 - [EVENTS](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#events)
 - [STATES](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#states)
 - MANIPULATION
-- BEHAVIOR
+- [BEHAVIOR](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#behavior)
 
 
 # ANIMAL METADATA
