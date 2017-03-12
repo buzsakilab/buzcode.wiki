@@ -1,3 +1,4 @@
+
     As stated on the homepage, "The goal is to have this repo as your one-stop-shop for code you may need as a Buzsaki Lab member."
      
 
@@ -27,5 +28,5 @@ DATA FORMATS
 
 USE
 
-   Expectation is that code will be downloaded and maintained via git.  See the wiki main page for links to more details, including how to download, how to contribute and code standards of practice for this repo.
+   Expectation is that code will be downloaded and maintained via git.  See the [wiki main page](https://github.com/buzsakilab/buzcode/wiki) for links to more details, including how to download, how to contribute and code standards of practice for this repo.
    Note we will also have detailed annotation of 
