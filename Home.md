@@ -4,6 +4,9 @@ The goal is to have this repo as your one-stop-shop for code you may need as a B
 **IMPORTANT**: everything is under collective development by the lab.  
 This wiki is the only mode of documentation, so please make sure to refer to this this wiki for best practices/standards, and document here as we develop them.  _If anything is not clear from the wiki in its current state, ask the slack, and update the wiki with all information necessary to make the wiki clear._  
 
+# Overview
+[Overview](https://github.com/buzsakilab/buzcode/wiki/Overview)
+
 # Getting started  
 [Install the repo](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo)  
 [Contributing to the repo](https://github.com/buzsakilab/buzcode/wiki/Contribution-Guidelines)  
