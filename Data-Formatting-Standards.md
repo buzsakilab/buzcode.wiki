@@ -165,17 +165,23 @@ A file format for storing experimental manipulations.
 Behavior: description of behavior, and time series of important aspects of behavior (position, head direction).  The 'behavior' field is a struct with fields.  Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds.  
 **File naming format**: fbasename.behaviordataName.behavior.mat
 
-Possible fields:
-*   position
-*   head_direction
-*   velocity (including angle relative to forward and speed)
-*   other_measure
-*   sample_rate: sampling rate of behavioral events
-*   description
-*   behavioral_events: important time markers
+Required fields:
+
+*   position: .x, .y, and .z subfields (LED tracking requires only .x and .y)
+*   units: millimeters, centimeters, meters[default]
+*   timestamps: array of timestamps that match the position subfields (in seconds) 
+*   samplingRate: sampling rate of behavioral tracking (Hz)
+
+Optional fields:
+
+*   orientation: .x, .y, .z, and .w subfields
+*   rotationType: euler or quaternion[default]
+*   description: text description of the experiment
+*   behavioralEvents: important time markers 
+*
 
 ## LED TRACKING
-[Process_ConvertBasler2Pos.m](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/PositionTracking/LEDTracking/Process_ConvertBasler2Pos.m)
+[bz_processConvertLED2Behav.m](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/positionTracking/LEDTracking/bz_processConvertLED2Behav.m)
 ## OPTITRACK/MOTIVE 3D HEAD TRACKING
-[Process_ConvertOptitrack2Pos.m](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/PositionTracking/optitrack/Process_ConvertOptitrack2Pos.m)
+[bz_processConvertOptitrack2Behav.m](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/positionTracking/optitrack/bz_processConvertOptitrack2Behav.m)
 ## MARKERLESS MOTION CAPTURE
