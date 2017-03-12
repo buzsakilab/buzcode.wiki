@@ -19,3 +19,14 @@ ANALYSIS SCRIPTS
    We have then copied and modified many of those scripts into our own functions with names starting "bz_".  For instance bz_FindRipples.m is based on FindRipples.m from the original FMA toolbox and both can be found in this repository.
 
 
+DATA FORMATS
+   Along with standardized scripts we will have standardized data formats.  These data formats are designed to be transparent and to have a "proper" level of modularity/complexity - allowing one to save relevant extracted aspects of data without having to reprocess them, but without too much clutter.  
+   Additionally it is worth noting that a major expectation is that
+1) Separate recordings are stored separately in independent folders (with foldernames matching recording names?)
+2) Files relating to each recording will be stored in the same folder as that recording.  
+   See our [Data Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards) page for more details
+
+USE
+
+   Expectation is that code will be downloaded and maintained via git.  See the wiki main page for links to more details, including how to download, how to contribute and code standards of practice for this repo.
+   Note we will also have detailed annotation of 
