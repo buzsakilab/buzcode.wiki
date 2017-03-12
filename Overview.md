@@ -9,14 +9,13 @@ APPROACH
 
 PREPROCESSING
 
-   We have not yet agreed on a single preprocessing stream and we may not ever.  However we have agreed that regardless of the preprocessing stream we will converge all preprocessing results into a single set of formats that can then be used by our analysis code.  Those formats are described under the Data Formatting Standards page on the wiki:
-https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards
+   We have not yet agreed on a single preprocessing stream and we may not ever.  However we have agreed that regardless of the preprocessing stream we will converge all preprocessing results into a single set of formats that can then be used by our analysis code.  Those formats are described under the [Data Formatting Standards page](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards) on the wiki.
 
 
 ANALYSIS SCRIPTS
 
    We have chosen, after a great deal of consideration, to base many of our functions on the FMAToolbox (available as a sub-package here: https://github.com/buzsakilab/buzcode/tree/master/externalPackages/FMAToolbox).  For maintenance of backwards compatibility with pre-existing scripts we have opted to leave these scripts untouched and with the same function names.  
-   We have then copied and modified many of those scripts into our own functions with names starting "bz_".  For instance bz_FindRipples.m is based on FindRipples.m from the original FMA toolbox and both can be found in this repository.
+   We have then copied and modified many of those scripts into our own functions with names starting "bz_".  For instance bz_FindRipples.m is based on FindRipples.m from the original FMA toolbox and both can be found in this repository.  The bz_ label is reserved for functions specifically modified from the FMA toolbox (?IS THIS RIGHT?).
 
 
 DATA FORMATS
@@ -24,7 +23,7 @@ DATA FORMATS
    Additionally it is worth noting that a major expectation is that
 1) Separate recordings are stored separately in independent folders (with foldernames matching recording names?)
 2) Files relating to each recording will be stored in the same folder as that recording.  
-   See our [Data Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards) page for more details
+   See our [Data Formatting Standards page](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards) for more details
 
 USE
 
