@@ -2,12 +2,14 @@ GOAL
 As stated on the homepage, "The goal is to have this repo as your one-stop-shop for code you may need as a Buzsaki Lab member."
      
 
+
 APPROACH
    We have chosen to use a mostly matlab-based approach and hope make a collection of functions for analysis of electrophysiologic, behavioral and other aspects of data from our neuroscience experiments.
 
    We break our repository into preprocessing elements (automated processing to extract LFP and spiking activity which are the basis of nearly all of our work) and analysis elements that will be individualized to the particular experiment and experimenter.
 
    We have also created standardized data storage formats to interact with this standardized code.
+
 
 
 PREPROCESSING
@@ -20,6 +22,7 @@ ANALYSIS SCRIPTS
    We have then copied and modified many of those scripts into our own functions with names starting "bz_".  For instance bz_FindRipples.m is based on FindRipples.m from the original FMA toolbox and both can be found in this repository.  The bz_ label is reserved for functions specifically modified from the FMA toolbox (?IS THIS RIGHT?).
 
 
+
 DATA FORMATS
    Along with standardized scripts we will have standardized data formats.  These data formats are designed to be transparent and to have a "proper" level of modularity/complexity - allowing one to save relevant extracted aspects of data without having to reprocess them, but without too much clutter.  
 
@@ -30,6 +33,8 @@ DATA FORMATS
 2) Files relating to each recording will be stored in the same folder as that recording.  
 
    See our [Data Formatting Standards page](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards) for more details
+
+
 
 USE
    It is expected that code will be downloaded and maintained via git.  See the [wiki main page](https://github.com/buzsakilab/buzcode/wiki) for links to more details, including how to download, how to contribute and code standards of practice for this repo.
