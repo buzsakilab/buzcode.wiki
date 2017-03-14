@@ -17,7 +17,7 @@ PREPROCESSING
 ANALYSIS SCRIPTS
    We have chosen, after a great deal of consideration, to base many of our functions on the FMAToolbox (available as a sub-package here: https://github.com/buzsakilab/buzcode/tree/master/externalPackages/FMAToolbox).  For maintenance of backwards compatibility with pre-existing scripts we have opted to leave these scripts untouched and with the same function names.  
 
-   We have then copied and modified many of those scripts into our own functions with names starting "bz_".  For instance bz_FindRipples.m is based on FindRipples.m from the original FMA toolbox and both can be found in this repository.  The bz_ label is reserved for functions specifically modified from the FMA toolbox (?IS THIS RIGHT?). I'd say the bz_ is for all functions we add (not only from FMAT)? That way we avoid name duplication with the other external packages and all our code can be searched in matlab with TAB autocomplete -DT
+   We have then copied and modified many of those scripts into our own functions with names starting "bz_".  For instance bz_FindRipples.m is based on FindRipples.m from the original FMA toolbox and both can be found in this repository.  The bz_ label for all functions we create and/or modify  That way we avoid name duplication with the other external packages (and all our code can be searched in matlab with TAB autocomplete).
 
 
 DATA FORMATS
