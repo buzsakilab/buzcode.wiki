@@ -121,12 +121,14 @@ Example Struct fields:
 The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscope. However, a .lfp.mat file format is also available for storage of LFP from select channels or processed LFP data.  For example, storing the wavelet spectrum or storing a copy of a single channel commonly used for analyses with artifacts removed. The .lfp.mat has within it a single struct called lfpprocessName.  
 **File naming format**: fbasename.lfpprocessName.lfp.mat  
 
-Struct fields:
+Struct fields (required):
 * lfpprocessName.timestamps: a [Nt x 1] vector of timestamps
 * lfpprocessName.sf: sampling frequency of the processed LFP
 * lfpprocessName.data: a [Nt x Nd] matrix of the processed LFP data (i.e. for 100 wavelet frequencies, Nd=100, for beta band-filtered signal from 56 channels, Nd=56)
 * lfpprocessName.channum: channel numbers(s) from which the LFP came (0-indexed)
 * lfpprocessName.parms: parameters used in processing of the LFP  
+(Examples of optional fields)
+* lfpprocessName.freqs: frequencies of each dimension (if applicable)
 
 # EVENTS
 An .event.mat is a file format for storing times and info about detected events. An .event.mat file has within it a single struct: eventName.   
