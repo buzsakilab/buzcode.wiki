@@ -124,7 +124,8 @@ The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscop
 Struct fields:
 * lfpprocessName.timestamps: a [Nt x 1] vector of timestamps
 * lfpprocessName.sf: sampling frequency of the processed LFP
-* lfpprocessName.data: a [Nt x Nd] matrix of the processed LFP data (i.e. for 100 wavelet frequencies, Nd = 100)
+* lfpprocessName.data: a [Nt x Nd] matrix of the processed LFP data (i.e. for 100 wavelet frequencies, Nd=100, for beta band-filtered signal from 56 channels, Nd=56)
+* lfpprocessName.channum: channel numbers(s) from which the LFP came (0-indexed)
 * lfpprocessName.parms: parameters used in processing of the LFP  
 
 # EVENTS
