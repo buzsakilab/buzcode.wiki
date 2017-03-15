@@ -118,7 +118,7 @@ Example Struct fields:
 
 
 # LFP
-The raw (1250Hz, all channels) LFP will be stored in a .lfp file, a la neuroscope. This file has the LFP data for every channel in the recording, and channels are 0-indexed.  
+The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file, a la neuroscope. This file has the LFP data for every channel in the recording, and channels are 0-indexed.  
 An additional .lfp.mat file format is also available for storage processed LFP data or LFP from select channels.  For example, one could store the wavelet spectrum or store a copy of a single channel commonly used for analyses with artifacts removed. The .lfp.mat has within it a single struct called lfpprocessName.   
 **File naming format**: fbaseName.lfpprocessName.lfp.mat  
 (eg. '/recording1/recording1.CA1Wavelets.lfp.mat')  
