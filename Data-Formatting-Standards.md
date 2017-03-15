@@ -130,7 +130,7 @@ Struct fields (required):
 * lfpprocessName.data: a [Nt x Nd] matrix of the processed LFP data (i.e. for 100 wavelet frequencies, Nd=100, for beta band-filtered signal from 56 channels, Nd=56)
 * lfpprocessName.channum: channel numbers(s) from which the LFP came (0-indexed)
 (Examples of optional fields)
-* lfpprocessName.parms: parameters used in processing of the LFP  
+* lfpprocessName.params: parameters used in processing of the LFP  
 * lfpprocessName.freqs: frequencies of each dimension (if applicable)
 * lfpprocessName.region: brain region where the recording site is  
 
