@@ -17,7 +17,7 @@ As you (inevitably) run into data types that don't really fit into any of these 
 
 # ANIMAL METADATA
 This is the most general category including all information that is valid for the whole experiment (i.e. animal).  
-**File naming format**: baseName.recordingMetadata.mat  
+**File naming format**: baseName.animalMetadata.mat  
  
 Information about the implant and implanted animal/brain.  
 *   Species
