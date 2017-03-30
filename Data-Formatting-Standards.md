@@ -158,6 +158,7 @@ _For example: SleepState.ints.REM will be a [N x 2] array of start and stop time
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
 *        .detectorparms: parameters used for detection  
+*        .detectiondate: date detection was run  
 (Other statetype-specific fields can be added as appropriate)  
 **Question**: what format is needed for The StateEditor?
 
