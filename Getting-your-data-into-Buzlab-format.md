@@ -2,6 +2,8 @@ We use .mat-based metadata and we will ask that this metadata be put in by the u
 
 Data is assumed to be organized into session folders.  Typically a session is a recording during one working day, say for 2-11 hours.  Each session folder has a name /basename/ and files in it will have names such as basename.dat, basename.xml, basename.SessionMetadata.mat.  The session folder's full path is called basepath.  Basepath is the default input for buzcode functions and again, is assumed to always end with a directory called basename.
 
+One point here for lab users is that this does not necessarily use .xml data as a primary input. That is because .xml files made in neuroscope or ndmanager are often filled with errors (ie amplification).  Rather this goes to the intan info.rhd or the amplipex .meta files to get the recording parameters directly from the recording itself, which should be more reliable than the .xml.  Rather this creates an .xml reflecting the user input here so that all information will be synchronized.
+
 We have two levels of initial Metadata organization we have decided to start with - Animal and Session.  
 
 Animalname.AnimalMetadata.mat can be created at any time including before any recordings are made and it includes things like surgical notes, probes implanted, viruses used, etc.  A Animalname.AnimalMetadata.mat file is created in this process and saved somewhere, commonly this might be in a directory containing all data for that animal (in which might also be found data for each recording session, typically a session is a recording during one working day).
@@ -30,12 +32,12 @@ BASIC SCHEME FOR CREATING METADATA
 TO CREATE AN ANIMAL METADATA FILE
 There are 3 levels of functions you can call in MATLAB to manipulate and create AnimalMetadata, each makes a bit more of an assumption than the last.
 - bz_EditAnimalMetadata - Opens up an animal metadata .m file in the matlab text editor so it can be manually edited and run.  Creates this .m file from defaults if it doesn't exist yet.  
-- bz_RunAnimalMetadata - (Creates and) opens and then allows user to auto run the .m file to create the .mat without further steps
+- bz_RunAnimalMetadata - (Creates and) opens and then allows user to trigger an auto-run the .m file to create the .mat without further steps
 - bz_PreprocessExtracellEphysAnimal.m - Executes bz_RunAnimalMetadata then also makes an .xml file.  Basically, assumes you are recording new ephys data.
 
 TO CREATE A SESSION METADATA FILE
 There are 3 levels of functions you can call in MATLAB to manipulate and create SessionMetadata, each makes a bit more of an assumption than the last.
 - bz_EditSessionMetadata - Opens up an session metadata .m file in the matlab text editor so it can be manually edited and run.  Creates this .m file from defaults if it doesn't exist yet.  
-- bz_RunSessionMetadata - (Creates and) opens and then allows user to auto run the .m file to create the .mat without further steps
+- bz_RunSessionMetadata - (Creates and) opens and then allows user to trigger an auto-run the .m file to create the .mat without further steps
 - bz_PreprocessExtracellEphysSession.m - Executes bz_RunSessionMetadata, makes an .xml file, concatenates .dat files together and makes a .lfp file from the concatenated .dat.  Basically, assumes you are recording new ephys data.
 
