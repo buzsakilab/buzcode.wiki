@@ -10,7 +10,7 @@ This wiki is the only mode of documentation, so please make sure to refer to thi
 # Getting started  
 [Install the repo](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo)  
 [Getting your data into Buzlab format](https://github.com/buzsakilab/buzcode/wiki/Getting-your-data-into-Buzlab-format)
-[Contributing to the repo](https://github.com/buzsakilab/buzcode/wiki/Contribution-Guidelines)  
+ [Contributing to the repo](https://github.com/buzsakilab/buzcode/wiki/Contribution-Guidelines)  
 
 # Standards
 [Database Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards)  
