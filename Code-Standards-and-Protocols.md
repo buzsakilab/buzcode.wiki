@@ -5,6 +5,7 @@ Detectors (i.e. bzDetectRipples)
 Workspace functions (i.e. bzWaveSpec)  
 ...
 
+NOTE: Basepath is the default input for buzcode functions
 
 
 Detectors should input basepath, and output/save detected events in .events.mat format.  
