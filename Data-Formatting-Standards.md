@@ -6,7 +6,6 @@ As you (inevitably) run into data types that don't really fit into any of these 
 **Table of Contents: Mat**
 - [ANIMAL METADATA](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#animal-metadata)
 - [SESSION INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#session-info)
-- SPIKE TIMES
 - [CELLINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#cellinfo)
 - [LFP](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#lfp)
 - [EVENTS](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#events)
@@ -77,10 +76,6 @@ Example Struct fields:
 *           SpkGrps: {1×13 cell}
 *       BadChannels: vector of channels not to use for clustering, LFP analyses
 
-# SPIKE TIMES
-An open question at the moment is how to store spike times and the info from clu/res/fet files. Two options are NWB format vs .mat (in a baseName.spiketimes.cellinfo.mat package?).
-
-
 # CELLINFO
 A .cellinfo.mat is a file format for storing info about recorded units.  
 For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question is if we also want to have a specific .mat that includes the basic cellinfo such as spiketimes, waveform shape, and peakchannel.  
@@ -89,8 +84,9 @@ For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question 
 **Conventions**: all cells should have associated with them a cellNum that is used to reference that cell in every cellinfo.mat. The cellNum is the number of that cell in Neuroscope. The reason for this is that neuroscope format is 0-indexed, so we shouldn't just use column index and hope that everything is OK with converting 0-index to 1-indexing.
 
 Struct Fields (Required):
-* CellID
-* ???
+* UID
+* sessionName
+* region
 
 Example Struct fields:
 *      SpikeGroupID: Which spike group it came from
