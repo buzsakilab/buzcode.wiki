@@ -35,4 +35,5 @@ DATA FORMATS
 USE
    It is expected that code will be downloaded and maintained via git.  See the [wiki main page](https://github.com/buzsakilab/buzcode/wiki) for links to more details, including how to download, how to contribute and code standards of practice for this repo.
 
-   Note we will also have detailed annotation of 
+See here for some ideas about how to use git
+https://gun.io/blog/how-to-github-fork-branch-and-pull-request/
