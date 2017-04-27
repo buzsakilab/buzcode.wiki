@@ -12,8 +12,9 @@ If on linux:
 `git config --global user.name "Your Name"`
 
 If on mac:  
-1) Get the [GitHub Desktop app](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo).  
-2) On the [buzcode repository](https://github.com/buzsakilab/buzcode), click "Clone or Download", then "Open in desktop".  
+1) Get the [GitHub Desktop app](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo). 
+2) Fork the the [buzcode repository](https://github.com/buzsakilab/buzcode): click "Fork"
+3) Clone your forked repository to your local machine: "Clone or Download", then "Open in desktop".  
 3) Select the folder on your machine where you want to keep your local copy of the repository. (NOT IN DROPBOX!)
 
 If on windows:
