@@ -16,7 +16,7 @@ As you (inevitably) run into data types that don't really fit into any of these 
 
 # ANIMAL METADATA
 This is the most general category including all information that is valid for the whole experiment (i.e. animal).  
-**File naming format**: baseName.animalMetadata.mat  
+**File naming format**: baseName.AnimalMetadata.mat  
  
 Information about the implant and implanted animal/brain.  
 *   Species
@@ -50,7 +50,7 @@ Information about the implant and implanted animal/brain.
 
 # SESSION INFO
 This structure will contain information that is specific for a given session. Most information can be extracted from 'basename.xml' using [LoadParameters.m](https://github.com/buzsakilab/buzcode/blob/master/externalPackages/FMAToolbox/IO/LoadParameters.m).  The **.channels**, **.region**, and **.depth** fields are NOT generated using LoadParameters and must either be entered manually or with another function.
-**File naming format**: baseName.sessionInfo.xml  
+**File naming format**: baseName.SessionMetadata.mat  
 
 Required struct fields:
 
