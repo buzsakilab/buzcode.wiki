@@ -9,16 +9,25 @@ Workspace functions (i.e. bz_WaveSpec)
 ### DEFAULT FILE HEADER (Documentation)
 
 % USAGE
+
 [outputs] = function(inputs) 
 
 % INPUTS
+
 x - is a variable
+
 y - is a string
+
 z - is logical
+
 % OUTPUTS
+
 a - is a result
+
 b - isn't 
+
 c - shows your result isn't significant
+
 
 % HELP
 Tips on how to use this function, other useful/related functions, etc. 
