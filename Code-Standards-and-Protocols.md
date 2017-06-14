@@ -14,23 +14,23 @@ Workspace functions (i.e. bz_WaveSpec)
 
 % INPUTS
 
-x - is a variable
+%   x - is a variable
 
-y - is a string
+%   y - is a string
 
-z - is logical
+%   z - is logical
 
 % OUTPUTS
 
-a - is a result
+%   a - is a result
 
-b - isn't 
+%   b - isn't 
 
-c - shows your result isn't significant
+%   c - shows your result isn't significant
 
 
 % HELP
-Tips on how to use this function, other useful/related functions, etc. 
+%    Tips on how to use this function, other useful/related functions, etc. 
 
 
 **All** functions should be able to take variables from the workspace as inputs. Additionally, a switch/case can be used to pass a folder path (basepath) as the first argument and variables can be loaded from that folder.  An example: 
