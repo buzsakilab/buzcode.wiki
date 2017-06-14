@@ -1,19 +1,28 @@
-Functions in this toolbox should be named bzFunctionName(), the bz* indicates it is a function that is compatible with our [Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Code-Standards-and-Protocols#formatting-standards).  When adding a function to the repository, please also add its name and a brief description to the respective Contents.txt file within that directory
+Functions in this toolbox should be named bz_FunctionName(), the bz_* indicates it is a function that is compatible with our [Formatting Standards](https://github.com/buzsakilab/buzcode/wiki/Code-Standards-and-Protocols#formatting-standards).  When adding a function to the repository, please also add its name and a brief description to the respective Contents.txt file within that directory
 
 ANALYSIS FUNCTION TYPES:  
-Detectors (i.e. bzDetectRipples)  
-Workspace functions (i.e. bzWaveSpec)  
+Detectors (i.e. bz_findRipples)  
+Workspace functions (i.e. bz_WaveSpec)  
 ...
 
-NOTE: Basepath is the default input for buzcode functions
-
-
-Detectors should input basepath, and output/save detected events in .events.mat format.  
-How to include input parms? Second input?
-
-
-
 # FORMATTING STANDARDS:
+### DEFAULT FILE HEADER (Documentation)
+
+% USAGE
+[outputs] = function(inputs) 
+
+% INPUTS
+x - is a variable
+y - is a string
+z - is logical
+% OUTPUTS
+a - is a result
+b - isn't 
+c - shows your result isn't significant
+
+% HELP
+Tips on how to use this function, other useful/related functions, etc. 
+
 
 **All** functions should be able to take variables from the workspace as inputs. Additionally, a switch/case can be used to pass a folder path (basepath) as the first argument and variables can be loaded from that folder.  An example: 
 
@@ -28,19 +37,7 @@ elseif isnumeric(varargin{1}) % if first arg is filtered LFP
     lfp = varargin{1};
 end`
 
-DEFAULT FILE HEADER (Documentation)
 
-% USAGE
-
-% INPUTS
-
-
-% OUTPUTS
-
-% HELP
-
-
-% SWITCHING BEHAVIOR (input args vs folder paths)
 
 # Default input/output arguments:
 ### INPUTS
