@@ -42,6 +42,18 @@ DEFAULT FILE HEADER (Documentation)
 
 % SWITCHING BEHAVIOR (input args vs folder paths)
 
+# Default input/output arguments:
+### INPUTS
+* 'basename' -base file name to load
+* 'basepath' -path to recording (where .dat/.clu/etc files are)
+* 'saveMat' - true/false that determines whether the function will save data/output into .mat files or just return outputs
+* 'overwrite' - true/false that determines whether the function will save over pre-existing .mat files from previous function calls
+* 'saveLocation' - path to where you would like output files saved
+* 'rejectChannels' - vector of 'bad' channels that you DO NOT want the function to use
+* 'channels' - vector of channels that you DO want the function to use/return
+
+### OUTPUTS
+
 
 # Protocol on modifying toolbox functions
 Option 1: Maintain FMA toolbox compatibility - never break backwards compatibility on an FMA function. If modifying FMA function in a way that breaks backwards compatibility, rename the function. ex. FindRipples_bz.
