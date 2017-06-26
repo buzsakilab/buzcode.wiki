@@ -92,22 +92,22 @@ Struct Fields (Required):
 * region
 
 Example Struct fields:
-*      SpikeGroupID: Which spike group it came from
-*        MaxChannel: Channel of max waveform
-*       PeakVoltage: Voltage of peak of max waveform
-*  PeakToTroughTime: Measured on average waveform
-*            LRatio: Clustering quality metric
+* SpikeGroupID: Which spike group it came from
+* MaxChannel: Channel of max waveform
+* PeakVoltage: Voltage of peak of max waveform
+* PeakToTroughTime: Measured on average waveform
+* LRatio: Clustering quality metric
 * IsolationDistance: Isolation quality metric
-*             Class: flexible category per user
-*          Promoter: based on optogenetic tagging response
-*    SynapticEffect: E or I.  Based on short timescale CCGs
-*    MeanFiringRate: Hz, Over whole recording
-*    ReceptiveField: Orientation, Place, Movement, Color, none
-*    WakeFiringRate: Hz
-*    NREMFiringRate: Hz
-*     REMFiringRate: Hz
+* Class: flexible category per user
+* Promoter: based on optogenetic tagging response
+* SynapticEffect: E or I.  Based on short timescale CCGs
+* MeanFiringRate: Hz, Over whole recording
+* ReceptiveField: Orientation, Place, Movement, Color, none
+* WakeFiringRate: Hz
+* NREMFiringRate: Hz
+* REMFiringRate: Hz
 * MicroarousalFiringRate: Hz
-*  RippleModulation: Ratio of ripple firing rate to baseline firing rate
+* RippleModulation: Ratio of ripple firing rate to baseline firing rate
 * So many others... we can think of this as something each user can add to - ie theta modulation depth etc etc
 
 
