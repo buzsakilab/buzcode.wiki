@@ -96,14 +96,13 @@ Example Struct fields:
 *        MaxChannel: Channel of max waveform
 *       PeakVoltage: Voltage of peak of max waveform, including +/- sign
 *  PeakToTroughTime: Measured on average waveform
-*  WaveletFrequency: From Stark et al 2013, verified on opto-tagged units
 *            LRatio: Clustering quality metric
 * IsolationDistance: Isolation quality metric
-*             Class: Arbitrary, flexible category per user.  
-*          Promoter: ie based on optogenetic tagging response
+*             Class: flexible category per user.  
+*          Promoter: based on optogenetic tagging response
 *    SynapticEffect: E or I.  Based on short timescale CCGs
 *    MeanFiringRate: Hz, Over whole recording
-*    ReceptiveField: Ie Orientation, Place, Movement, Color, none
+*    ReceptiveField: Orientation, Place, Movement, Color, none
 *    WakeFiringRate: Hz
 *    NREMFiringRate: Hz
 *     REMFiringRate: Hz
