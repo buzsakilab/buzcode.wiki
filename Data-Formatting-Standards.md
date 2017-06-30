@@ -6,6 +6,7 @@ As you (inevitably) run into data types that don't really fit into any of these 
 **Table of Contents: Mat**
 - [ANIMAL METADATA](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#animal-metadata)
 - [SESSION INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#session-info)
+- [POPINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#popinfo)
 - [CELLINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#cellinfo)
 - [LFP](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#lfp)
 - [EVENTS](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#events)
@@ -77,6 +78,18 @@ Optional struct fields:
 *   ElecGp: {1×13 cell}    (only for backwards compatibility, redundant with .spikeGroups)
 *   nElecGps: 13           (only for backwards compatibility, redundant with .spikeGroups)
 *   SampleTime: 50
+
+
+# POPINFO
+A .popinfo.mat is a file format for storing info about a population of neurons.  This can be used to store data/results for population decoding methods.
+**File naming format**: fbasename.popinfoName.popinfo.mat 
+
+Struct Fields (Required):
+* UID - list of UIDs for the cells in the population
+* sessionName
+* region
+Example Struct fields:
+* results: Matlab table with decoding results
 
 
 # CELLINFO
