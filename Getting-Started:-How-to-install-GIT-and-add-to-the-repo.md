@@ -51,6 +51,9 @@ Copy the URL of the forked repository and clone it to your local machine
 
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
+
+Make sure you have sync'd the most recent version of buzskakilab/buzcode (follow #3 above)
+
 Move to a directory you'd like to make changes in the forked repository
 
 `cd analysis/spikes/synapticTimescaleConnectivity/`
