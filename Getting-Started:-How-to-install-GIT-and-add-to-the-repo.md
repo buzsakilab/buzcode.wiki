@@ -33,7 +33,9 @@ Copy the URL of the forked repository and clone it to your local machine
 
 If on linux:
 1) [Configure buzsakilab/buzcode as an _upstream_ repository for your fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/) (First Time)
+
 `cd /yourlocalcopy/buzcode`
+
 `git remote add upstream https://github.com/buzsakilab/buzcode`
 
 2) [Sync your fork with buzsakilab/buzcode](https://help.github.com/articles/syncing-a-fork/) (Every time)
@@ -48,9 +50,14 @@ If on linux:
 
 `git merge upstream/master`
 
+If on mac:
+1) In the git desktop app, click Update from buzsakilab/master
+2) Click Sync
+3) Celebrate!
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
 
+If on linux:
 1) Make sure you have sync'd the most recent version of buzskakilab/buzcode (follow #3 above)
 
 2) Move to a directory you'd like to make changes in the forked repository
@@ -76,5 +83,11 @@ If on linux:
 
 8) You should see your forked version and the buzsaki lab repositories.  Click "Create pull request"
 
-
 You're all set!
+
+If on mac:
+1) In the git desktop app, click Update from buzsakilab/master
+2) Commit your changes to master
+3) Click Sync
+4) Click Pull Request
+3) Celebrate!
