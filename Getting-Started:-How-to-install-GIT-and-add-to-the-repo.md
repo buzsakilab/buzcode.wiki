@@ -41,7 +41,7 @@ Copy the URL of the forked repository and clone it to your local machine
 
 `git merge upstream/master`
 
-`git push origin/master`
+`git push origin master`
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
 Move to a directory you'd like to make changes in the forked repository
