@@ -31,13 +31,13 @@ Copy the URL of the forked repository and clone it to your local machine
 
 # 3) HOW TO UPDATE YOUR FORKED REPO TO THE LATEST VERSION ON BUZSAKILAB/BUZCODE
 
-[Configure buzsakilab/buzcode as an _upstream_ repository for your fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
+[Configure buzsakilab/buzcode as an _upstream_ repository for your fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/) (First Time)
 
 `cd /yourlocalcopy/buzcode`
 
 `git remote add upstream https://github.com/buzsakilab/buzcode`
 
-[Sync your fork with buzsakilab/buzcode](https://help.github.com/articles/syncing-a-fork/)
+[Sync your fork with buzsakilab/buzcode](https://help.github.com/articles/syncing-a-fork/) (Every time)
 
 `cd /yourlocalcopy/buzcode`
 
