@@ -31,13 +31,13 @@ Copy the URL of the forked repository and clone it to your local machine
 
 # 3) HOW TO UPDATE YOUR FORKED REPO TO THE LATEST VERSION ON BUZSAKILAB/BUZCODE
 
-[Configure buzsakilab/buzcode as an _upstream_ repository for your fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/) (First Time)
+1) [Configure buzsakilab/buzcode as an _upstream_ repository for your fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/) (First Time)
 
 `cd /yourlocalcopy/buzcode`
 
 `git remote add upstream https://github.com/buzsakilab/buzcode`
 
-[Sync your fork with buzsakilab/buzcode](https://help.github.com/articles/syncing-a-fork/) (Every time)
+2) [Sync your fork with buzsakilab/buzcode](https://help.github.com/articles/syncing-a-fork/) (Every time)
 
 `cd /yourlocalcopy/buzcode`
 
@@ -52,27 +52,30 @@ Copy the URL of the forked repository and clone it to your local machine
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
 
-Make sure you have sync'd the most recent version of buzskakilab/buzcode (follow #3 above)
+1) Make sure you have sync'd the most recent version of buzskakilab/buzcode (follow #3 above)
 
-Move to a directory you'd like to make changes in the forked repository
+2) Move to a directory you'd like to make changes in the forked repository
 
 `cd analysis/spikes/synapticTimescaleConnectivity/`
 
-Copy your code or make changes here (Don't use lab member names, use a folder name that describes the analysis)
+3) Copy your code or make changes here (Don't use lab member names, use a folder name that describes the analysis)
 
-`cd /buzcode`
+4) Change directory to the home directory of your local version of buzcode
 
+`cd /yourlocalcopy/buzcode`
+
+5) Add, commit, and push your changes to the online version of your forked repository
 `git add -A`
 
 `git commit -m "synapse detection added"`
 
 `git push origin master`
 
-Navigate to the original buzsakilab repo in a web browser (https://github.com/buzsakilab/buzcode)
+6) Navigate to the original buzsakilab repo in a web browser (https://github.com/buzsakilab/buzcode)
 
-Click "New pull request" (upper left button)
+7) Click "New pull request" (upper left button)
 
-You should see your forked version and the buzsaki lab repositories.  Click "Create pull request"
+8) You should see your forked version and the buzsaki lab repositories.  Click "Create pull request"
 
 
 You're all set!
