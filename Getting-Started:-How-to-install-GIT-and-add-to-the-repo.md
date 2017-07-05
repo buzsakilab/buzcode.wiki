@@ -18,7 +18,7 @@ If on mac:
 3) Select the folder on your machine where you want to keep your local copy of the repository. (NOT IN DROPBOX!)
 
 If on windows:
-
+1) Figure it out and fill in the wiki with the instructions
 
 
 # 2) GET THE BUZLAB REPO (code package)  
