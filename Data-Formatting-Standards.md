@@ -152,7 +152,8 @@ Struct fields (required):
 *           times: (required) neuroscope compatible matrix with 1-2 columns - [timestamps] or [starts stops]
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
-*        .detectorparms: parameters used for detection  
+*         .detectionparms: parameters used for detection  
+*         .detectiondate: date of detection
 (examples of optional event-specific fields)  
 *      amplitudes: [Nx1 matrix]
 *     frequencies: [Nx1 matrix]
@@ -168,8 +169,8 @@ Struct fields (required):
 _For example: SleepState.ints.REM will be a [N x 2] array of start and stop times of all REM epochs and SleepState.ints.NREM will be a [N x 2] array of start and stop times of all NREM epochs._  
 *    detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
-*        .detectorparms: parameters used for detection  
-*        .detectiondate: date detection was run  
+*         .detectionparms: parameters used for detection  
+*         .detectiondate: date detection was run  
 (Other statetype-specific fields can be added as appropriate)  
 **Question**: what format is needed for The StateEditor?
 
