@@ -154,6 +154,7 @@ Struct fields (required):
 *         .detectorname: name of the function used for detection
 *         .detectionparms: parameters used for detection  
 *         .detectiondate: date of detection
+*         .detectionintervals: [start stop] pairs of intervals used for detection (optional)
 (examples of optional event-specific fields)  
 *      amplitudes: [Nx1 matrix]
 *     frequencies: [Nx1 matrix]
