@@ -144,9 +144,9 @@ Struct fields (required):
 * lfpprocessName.region: brain region where the recording site is  
 
 # EVENTS
-An .event.mat is a file format for storing times and info about detected events. An .event.mat file has within it a single struct: eventName.   
-**File naming format**: fbasename.eventName.event.mat  
-_Functions for detection and creation of .event.mats can be found here_: [detectors] (https://github.com/buzsakilab/buzcode/tree/master/detectors/eventDetection)  
+An .events.mat is a file format for storing times and info about detected events. An .events.mat file has within it a single struct: eventsName.   
+**File naming format**: fbasename.eventName.events.mat  
+_Functions for detection and creation of .events.mats can be found here_: [detectors] (https://github.com/buzsakilab/buzcode/tree/master/detectors/eventDetection)  
 
 
 Struct fields (required):  
