@@ -134,14 +134,14 @@ An additional .lfp.mat file format is also available for storage processed LFP d
 (eg. '/recording1/recording1.CA1Wavelets.lfp.mat')  
 
 Struct fields (required):
-* lfpprocessName.timestamps: a [Nt x 1] vector of timestamps (Q: should be 't' or 'timestamps'?)
-* lfpprocessName.sf: sampling frequency of the processed LFP
-* lfpprocessName.data: a [Nt x Nd] matrix of the processed LFP data (i.e. for 100 wavelet frequencies, Nd=100, for beta band-filtered signal from 56 channels, Nd=56)
-* lfpprocessName.channum: channel numbers(s) from which the LFP came (0-indexed)
+* data: a [Nt x Nd] matrix of the processed LFP data (i.e. for 100 wavelet frequencies, Nd=100, for beta band-filtered signal from 56 channels, Nd=56)
+* timestamps: a [Nt x 1] vector of timestamps (Q: should be 't' or 'timestamps'?)
+* samplingRate: sampling frequency of the processed LFP
+* channels: channel numbers(s) from which the LFP came (0-indexed)
 (Examples of optional fields)
-* lfpprocessName.params: parameters used in processing of the LFP  
-* lfpprocessName.freqs: frequencies of each dimension (if applicable)
-* lfpprocessName.region: brain region where the recording site is  
+* params: parameters used in processing of the LFP  
+* freqs: frequencies of each dimension (if applicable)
+* region: brain region where the recording site is  
 
 # EVENTS
 An .events.mat is a file format for storing times and info about detected events. An .events.mat file has within it a single struct: eventsName.   
@@ -150,8 +150,8 @@ _Functions for detection and creation of .events.mats can be found here_: [detec
 
 
 Struct fields (required):  
-*           timestamps: (required) neuroscope compatible matrix with 1-2 columns - [starts stops]
-*    detectorinfo: substructure with information about the detection method
+*    timestamps: (required) neuroscope compatible matrix with 1-2 columns - [starts stops]
+*    detectorinfo: substructure with information about the detection method (fields below)
 *         .detectorname: name of the function used for detection
 *         .detectionparms: parameters used for detection  
 *         .detectiondate: date of detection
@@ -174,7 +174,6 @@ _For example: SleepState.ints.REM will be a [N x 2] array of start and stop time
 *         .detectionparms: parameters used for detection  
 *         .detectiondate: date detection was run  
 (Other statetype-specific fields can be added as appropriate)  
-**Question**: what format is needed for The StateEditor?
 
 # MANIPULATION
 A file format for storing experimental manipulations.  
