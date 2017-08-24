@@ -95,7 +95,7 @@ Example Struct fields:
 
 # CELLINFO
 A .cellinfo.mat is a file format for storing info about recorded units.  
-For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. One very common cellinfo.mat file is baseName.spikes.cellinfo.mat.
+For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. One very common cellinfo.mat file is baseName.spikes.cellinfo.mat.  
 **File naming format**: baseName.cellinfoName.cellinfo.mat  
 
 **Conventions**: all cells should have associated with them a UID (unit ID#) that is used to reference that cell in every cellinfo.mat. The UID is the number of that cell in Neuroscope (i.e. 0-indexed).
