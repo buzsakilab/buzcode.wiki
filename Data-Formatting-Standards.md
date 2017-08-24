@@ -127,7 +127,7 @@ Example Struct fields:
 
 
 # LFP
-The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file, a la neuroscope. This file has the LFP data for every channel in the recording, and channels are 0-indexed.  
+The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file, a la neuroscope. This file has the LFP data for every channel in the recording, and channels are 0-indexed.  LFP can be loaded into a buzcode lfp structure in matlab using the I/O function bz_GetLFP.
 
 An additional .lfp.mat file format is also available for storage processed LFP data or LFP from select channels.  For example, one could store the wavelet spectrum or store a copy of a single channel commonly used for analyses with artifacts removed. The .lfp.mat has within it a single struct called lfpprocessName.   
 **File naming format**: fbaseName.lfpprocessName.lfp.mat  
@@ -135,7 +135,7 @@ An additional .lfp.mat file format is also available for storage processed LFP d
 
 Struct fields (required):
 * data: a [Nt x Nd] matrix of the processed LFP data (i.e. for 100 wavelet frequencies, Nd=100, for beta band-filtered signal from 56 channels, Nd=56)
-* timestamps: a [Nt x 1] vector of timestamps (Q: should be 't' or 'timestamps'?)
+* timestamps: a [Nt x 1] vector of timestamps
 * samplingRate: sampling frequency of the processed LFP
 * channels: channel numbers(s) from which the LFP came (0-indexed)
 (Examples of optional fields)
@@ -150,7 +150,7 @@ _Functions for detection and creation of .events.mats can be found here_: [detec
 
 
 Struct fields (required):  
-*    timestamps: (required) neuroscope compatible matrix with 1-2 columns - [starts stops]
+*    timestamps: neuroscope compatible matrix with 1-2 columns - [starts stops]
 *    detectorinfo: substructure with information about the detection method (fields below)
 *         .detectorname: name of the function used for detection
 *         .detectionparms: parameters used for detection  
@@ -173,7 +173,6 @@ _For example: SleepState.ints.REM will be a [N x 2] array of start and stop time
 *         .detectorname: name of the function used for detection
 *         .detectionparms: parameters used for detection  
 *         .detectiondate: date detection was run  
-(Other statetype-specific fields can be added as appropriate)  
 
 # MANIPULATION
 A file format for storing experimental manipulations.  
