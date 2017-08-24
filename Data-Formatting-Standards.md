@@ -95,10 +95,10 @@ Example Struct fields:
 
 # CELLINFO
 A .cellinfo.mat is a file format for storing info about recorded units.  
-For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. An open question is if we also want to have a specific .mat that includes the basic cellinfo such as spiketimes, waveform shape, and peakchannel.  
-**File naming format**: fbasename.cellinfoName.cellinfo.mat  
+For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. One very common cellinfo.mat file is baseName.spikes.cellinfo.mat.
+**File naming format**: baseName.cellinfoName.cellinfo.mat  
 
-**Conventions**: all cells should have associated with them a cellNum that is used to reference that cell in every cellinfo.mat. The cellNum is the number of that cell in Neuroscope. The reason for this is that neuroscope format is 0-indexed, so we shouldn't just use column index and hope that everything is OK with converting 0-index to 1-indexing.
+**Conventions**: all cells should have associated with them a UID (unit ID#) that is used to reference that cell in every cellinfo.mat. The UID is the number of that cell in Neuroscope (i.e. 0-indexed).
 
 Struct Fields (Required):
 * UID
