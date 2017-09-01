@@ -199,11 +199,12 @@ Required fields:
 *    .acquisitionsystem: (example 'optitrack','LED','motion capture')
 *    .processingfunction: name of the function used to process the behavior
 
-Data Substructures (at least one required): 
-*   position: .x, .y, and .z subfields (LED tracking requires only .x and .y)
+Possible Data Substructures: 
+*   position: .x, .y, and .z
 *   .units: millimeters, centimeters, meters[default]
-*   orientation: .x, .y, .z, and .w subfields
+*   orientation: .x, .y, .z, and .w
 *   .rotationType: euler or quaternion[default]
+*   pupil: .x, .y, .diameter
 
 Optional fields:
 *   events: substructure of important time markers and information for behavioral events
