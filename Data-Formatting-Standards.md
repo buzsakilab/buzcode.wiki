@@ -138,6 +138,7 @@ Struct fields (required):
 * timestamps: a [Nt x 1] vector of timestamps
 * samplingRate: sampling frequency of the processed LFP
 * channels: channel numbers(s) from which the LFP came (0-indexed)
+
 Struct fields (optional):
 * duration: length (in seconds) of recording
 * params: parameters used in processing of the LFP  
