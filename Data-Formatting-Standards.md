@@ -198,6 +198,7 @@ Required fields:
 *    .description: text description of the behavior
 *    .acquisitionsystem: (example 'optitrack','LED','motion capture')
 *    .processingfunction: name of the function used to process the behavior
+*    .substructnames: names of the datasubstructs
 
 Possible Data Substructures: 
 *   position: .x, .y, and .z
