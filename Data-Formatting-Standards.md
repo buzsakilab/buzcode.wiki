@@ -169,7 +169,8 @@ A data format for holding multiple temporal states with starts and stops. A .sta
 **File naming format**: fbasename.statetypeName.states.mat  
 
 Struct fields (required):  
-*           ints: a structure containing stop/start times for each state.  
+*           ints: a structure containing stop/start times for each state. 
+*            .stateName [N x 2] start/stop time for each instance of state stateName
 _For example: SleepState.ints.REM will be a [N x 2] array of start and stop times of all REM epochs and SleepState.ints.NREM will be a [N x 2] array of start and stop times of all NREM epochs._  
 *         detectorinfo: substructure with information about the detection method
 *         .detectorname: name of the function used for detection
