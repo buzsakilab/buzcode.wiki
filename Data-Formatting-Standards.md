@@ -186,23 +186,28 @@ A file format for storing experimental manipulations. A .manipulation.mat file h
 
 
 # BEHAVIOR
-Behavior: description of behavior, and time series of important aspects of behavior (position, head direction).  The 'behavior' field is a struct with fields.  Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds.  
+A data format for storing behavioral data. A .behavior.mat file contains a single struct: behaviorName. The behaviorName struct contains a description of the behavior, time series of important aspects of behavior (i.e. position, head direction), and can also contain relevant behavioral events.
+Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds, and time 0 should be aligned to the start of the LFP file.  
 **File naming format**: fbasename.behaviordataName.behavior.mat
 
 Required fields:
-
-*   position: .x, .y, and .z subfields (LED tracking requires only .x and .y)
-*   units: millimeters, centimeters, meters[default]
-*   timestamps: array of timestamps that match the position subfields (in seconds) 
+*   timestamps: array of timestamps that match the data subfields (in seconds) 
+*   (datasubstruct): a substructure containing the behavior values corresponding to each timestamps - see below
 *   samplingRate: sampling rate of behavioral tracking (Hz)
+*   behaviorinfo: a substructure with information about the behavior, acquisition, and processing
+*    .description: text description of the behavior
+*    .acquisitionsystem: (example 'optitrack','LED','motion capture')
+*    .processingfunction: name of the function used to process the behavior
+
+Data Substructures (at least one required): 
+*   position: .x, .y, and .z subfields (LED tracking requires only .x and .y)
+*   .units: millimeters, centimeters, meters[default]
+*   orientation: .x, .y, .z, and .w subfields
+*   .rotationType: euler or quaternion[default]
 
 Optional fields:
+*   events: substructure of important time markers and information for behavioral events
 
-*   orientation: .x, .y, .z, and .w subfields
-*   rotationType: euler or quaternion[default]
-*   description: text description of the experiment
-*   behavioralEvents: important time markers 
-*
 
 ## LED TRACKING
 [bz_processConvertLED2Behav.m](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/positionTracking/LEDTracking/bz_processConvertLED2Behav.m)
