@@ -178,8 +178,12 @@ _For example: SleepState.ints.REM will be a [N x 2] array of start and stop time
 *         .detectiondate: date detection was run  
 
 # MANIPULATION
-A file format for storing experimental manipulations.  
+A file format for storing experimental manipulations. A .manipulation.mat file has within it a single struct: manipulationName. 
 **File naming format**: fbasename.manipulationName.manipulation.mat  
+
+*        timestamps: a [Nt x 1] vector of timestamps that correspond to manipulation time
+*        data: a [Nt x Nd] matrix containing the corresponding manipulation value (i.e. magnitude) at each timestamp. Can have multiple columns for multiple types of co-occuring manipulation. Manipulations that don't correspond to the same timestamps should have separate manipulation.mat files
+
 
 # BEHAVIOR
 Behavior: description of behavior, and time series of important aspects of behavior (position, head direction).  The 'behavior' field is a struct with fields.  Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds.  
