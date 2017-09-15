@@ -98,7 +98,7 @@ A .cellinfo.mat is a file format for storing info about recorded units.
 For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. One very common cellinfo.mat file is baseName.spikes.cellinfo.mat.  
 **File naming format**: baseName.cellinfoName.cellinfo.mat  
 
-**Conventions**: all cells should have associated with them a UID (unit ID#) that is used to reference that cell in every cellinfo.mat. The UID is the number of that cell in Neuroscope (i.e. 0-indexed).
+**Conventions**: all cells should have associated with them a UID (unit ID#) that is used to reference that cell in every cellinfo.mat. This UID is generated the first time bz_GetSpikes is called.
 
 Struct Fields (Required):
 * UID
