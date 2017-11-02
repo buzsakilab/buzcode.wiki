@@ -152,7 +152,7 @@ _Functions for detection and creation of .events.mats can be found here_: [detec
 
 
 Struct fields (required):  
-*    timestamps: neuroscope compatible matrix with 1-2 columns - [starts stops]
+*    timestamps: neuroscope compatible matrix with 1-2 columns - [starts stops] (in seconds)
 *    detectorinfo: substructure with information about the detection method (fields below)
 *         .detectorname: name of the function used for detection
 *         .detectionparms: parameters used for detection  
