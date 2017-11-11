@@ -88,8 +88,8 @@ If on linux:
 You're all set!
 
 If on mac:
-1) In the git desktop app, click Update from buzsakilab/master
-2) Commit your changes to master
-3) Click Sync
-4) Click Pull Request
-3) Celebrate!
+1) In the git desktop app, first make sure you have "commit"-ed and "sync"-ed your changes
+2) click Update from buzsakilab/master
+2.5) Fix any conflicts if they exist
+3) Click Pull Request
+4) Celebrate!
