@@ -51,7 +51,9 @@ Information about the implant and implanted animal/brain.
 
 # SESSION INFO
 This structure will contain information that is specific for a given session. Most information can be extracted from 'basename.xml' using [LoadParameters.m](https://github.com/buzsakilab/buzcode/blob/master/externalPackages/FMAToolbox/IO/LoadParameters.m).  The **.depth** field are NOT generated using LoadParameters and must either be entered manually or with another function.
-Note: **regions** can be added to the .xml using the [regions plugin](buzcode/preprocessing/metadata/regions.xml), **badchannels** can be added to the .xml with the [badchannels plugin](buzcode/preprocessing/metadata/badchannels.xml), and .   
+Note: **regions** can be added to the .xml using the [regions plugin](buzcode/preprocessing/metadata/regions.xml), **badchannels** can be added to the .xml with the [badchannels plugin](buzcode/preprocessing/metadata/badchannels.xml). OR both can be added using bz_getSessionInfo(basePath,'editGUI’,true).  (BETA, please improve!)
+
+
 **File naming format**: baseName.sessionInfo.mat  
 
 Required struct fields:
