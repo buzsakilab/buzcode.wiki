@@ -69,10 +69,10 @@ Required struct fields:
 *   VoltageRange: 20
 *   Amplification: 1000
 *   lfpSampleRate: 1250
-*   BadChannels: vector of channels not to use for clustering, LFP analyses (default = [])
 
 Optional struct fields:
 
+*   badchannels: vector of channels not to use for clustering, LFP analyses (default = [])
 *   rates: [1×1 struct]    (only for backwards compatibility)
 *   Offset: 0
 *   nBits: 16
