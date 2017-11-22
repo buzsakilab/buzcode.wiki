@@ -23,10 +23,10 @@ Check out the [git tutorials](https://guides.github.com)!
 1) Figure it out and fill in the wiki with the instructions
 
 
-# 2) GET THE BUZLAB REPO (code package)  
-1) Fork (press the fork button in the upper right on the [buzcode github page](https://github.com/buzsakilab/buzcode)). This fork is your personal copy of the buzcode repository.
+# 2) GET THE BUZCODE REPO (code package)  
+1) Fork your own copy of the buzcode repository (press the fork button in the upper right on the [buzcode github page](https://github.com/buzsakilab/buzcode)). This fork is your personal copy of the buzcode repository.
 
-2) Copy the URL of the forked repository and clone it to your local machine
+2) Copy the URL of the forked repository and clone it to your local machine, either via command line or desktop app. 
 
 **(Linux) Command line:**  
 `git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
