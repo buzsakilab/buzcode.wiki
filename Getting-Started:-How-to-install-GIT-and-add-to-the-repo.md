@@ -94,7 +94,7 @@ Before making any changes, make sure you have the most recent version of buzcode
 
 You're all set!
 
-**If on mac:**  
+**(Mac/Windows) Desktop App:**  
 1) In the git desktop app, first make sure you have "commit"-ed and "sync"-ed your changes
 2) click Update from buzsakilab/master
 2.5) Fix any conflicts if they exist
