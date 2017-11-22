@@ -24,12 +24,15 @@ If on windows:
 
 
 # 2) GET THE BUZLAB REPO (code package)  
-Fork (press the fork button in the upper right on the buzcode github)  
+1) Fork (press the fork button in the upper right on the [buzcode github page](https://github.com/buzsakilab/buzcode)). This fork is your personal copy of the buzcode repository.
 
-Copy the URL of the forked repository and clone it to your local machine
+2) Copy the URL of the forked repository and clone it to your local machine
 
+(Linux) Command line:
 `git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
 
+(Mac/Windows) Desktop App:
+Make sure you have the [desktop app](https://desktop.github.com). In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click the green button "Clone or download". Then click Open in desktop
 
 # 3) HOW TO UPDATE YOUR FORKED REPO TO THE LATEST VERSION ON BUZSAKILAB/BUZCODE
 
