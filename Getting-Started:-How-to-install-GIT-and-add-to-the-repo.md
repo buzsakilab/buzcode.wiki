@@ -5,7 +5,7 @@ Welcome to the buzcode git repo, your one-stop-shop for all Buzsaki lab code! Th
 # 1) INSTALL GIT  
 Check out the [git tutorials](https://guides.github.com)!
 
-If on linux:
+**If on linux:**  
 
 `sudo apt-get install git-all`
 
@@ -13,7 +13,7 @@ If on linux:
 
 `git config --global user.name "Your Name"`
 
-If on mac:  
+**If on mac:**  
 1) Get the [GitHub Desktop app](https://github.com/buzsakilab/buzcode/wiki/Getting-Started:-How-to-install-GIT-and-add-to-the-repo). 
 2) Fork the the [buzcode repository](https://github.com/buzsakilab/buzcode): click "Fork"
 3) Clone your forked repository to your local machine: "Clone or Download", then "Open in desktop".  
