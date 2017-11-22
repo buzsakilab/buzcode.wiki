@@ -19,7 +19,7 @@ Check out the [git tutorials](https://guides.github.com)!
 3) Clone your forked repository to your local machine: "Clone or Download", then "Open in desktop".  
 3) Select the folder on your machine where you want to keep your local copy of the repository. (NOT IN DROPBOX!)
 
-If on windows:  
+**If on windows:**  
 1) Figure it out and fill in the wiki with the instructions
 
 
