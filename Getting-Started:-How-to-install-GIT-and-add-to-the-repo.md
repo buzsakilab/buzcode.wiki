@@ -39,7 +39,7 @@ In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click
 
 # 3) HOW TO UPDATE YOUR FORKED REPO TO THE LATEST VERSION ON BUZSAKILAB/BUZCODE
 
-If on linux:
+**If on linux:**  
 1) [Configure buzsakilab/buzcode as an _upstream_ repository for your fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/) (First Time)
 
 `cd /yourlocalcopy/buzcode`
@@ -58,14 +58,14 @@ If on linux:
 
 `git merge upstream/master`
 
-If on mac:
+**If on mac:**  
 1) In the git desktop app, click Update from buzsakilab/master
 2) Click Sync
 3) Celebrate!
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
 
-If on linux:
+**If on linux:**
 1) Make sure you have sync'd the most recent version of buzskakilab/buzcode (follow #3 above)
 
 2) Move to a directory you'd like to make changes in the forked repository
@@ -93,7 +93,7 @@ If on linux:
 
 You're all set!
 
-If on mac:
+**If on mac:**  
 1) In the git desktop app, first make sure you have "commit"-ed and "sync"-ed your changes
 2) click Update from buzsakilab/master
 2.5) Fix any conflicts if they exist
