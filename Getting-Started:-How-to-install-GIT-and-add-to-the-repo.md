@@ -64,6 +64,7 @@ In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click
 3) Celebrate!
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
+Before making any changes, make sure you have the most recent version of buzcode (follow #3 above)!!!
 
 **If on linux:**
 1) Make sure you have sync'd the most recent version of buzskakilab/buzcode (follow #3 above)
