@@ -32,7 +32,8 @@ If on windows:
 `git clone URL (should be --> https://github.com/YOURGITHUBUSERNAME/buzcode)`
 
 **(Mac/Windows) Desktop App:**  
-Make sure you have the [desktop app](https://desktop.github.com). In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click the green button "Clone or download". Then click Open in desktop
+Make sure you have the [desktop app](https://desktop.github.com).  
+In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click the green button "Clone or download". Then click "Open in desktop"
 
 # 3) HOW TO UPDATE YOUR FORKED REPO TO THE LATEST VERSION ON BUZSAKILAB/BUZCODE
 
