@@ -194,20 +194,21 @@ Note: care needs to be taken to insure we are storing time data well, i.e. that 
 
 Required fields:
 *   timestamps: array of timestamps that match the data subfields (in seconds) 
-*   (datasubstruct): a substructure containing the behavior values corresponding to each timestamps - see below
 *   samplingRate: sampling rate of behavioral tracking (Hz)
 *   behaviorinfo: a substructure with information about the behavior, acquisition, and processing
-*    .description: text description of the behavior
-*    .acquisitionsystem: (example 'optitrack','LED','motion capture')
-*    .processingfunction: name of the function used to process the behavior
-*    .substructnames: names of the datasubstructs
+*       .description: text description of the behavior
+*       .acquisitionsystem: (example 'optitrack','LED','motion capture')
+*       .processingfunction: name of the function used to process the behavior
+*       .substructnames: names of the datasubstructs (i.e. 'position')
+*   (datasubstruct): a substructure containing the behavior values corresponding to each timestamps - see below
 
 Possible Data Substructures: 
 *   position: .x, .y, and .z
-*   .units: millimeters, centimeters, meters[default]
+*   units: millimeters, centimeters, meters[default]
 *   orientation: .x, .y, .z, and .w
-*   .rotationType: euler or quaternion[default]
+*   rotationType: euler or quaternion[default]
 *   pupil: .x, .y, .diameter
+
 
 Optional fields:
 *   events: substructure of important time markers and information for behavioral events
