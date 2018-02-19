@@ -196,10 +196,10 @@ Required fields:
 *   timestamps: array of timestamps that match the data subfields (in seconds) 
 *   samplingRate: sampling rate of behavioral tracking (Hz)
 *   behaviorinfo: a substructure with information about the behavior, acquisition, and processing
-*       .description: text description of the behavior
-*       .acquisitionsystem: (example 'optitrack','LED','motion capture')
-*       .processingfunction: name of the function used to process the behavior
-*       .substructnames: names of the datasubstructs (i.e. 'position')
+*    .description: text description of the behavior
+*    .acquisitionsystem: (example 'optitrack','LED','motion capture')
+*    .processingfunction: name of the function used to process the behavior
+*    .substructnames: names of the datasubstructs (i.e. 'position')
 *   (datasubstruct): a substructure containing the behavior values corresponding to each timestamps - see below
 
 Possible Data Substructures: 
