@@ -178,6 +178,11 @@ _For example: SleepState.ints.REM will be a [N x 2] array of start and stop time
 *         .detectorname: name of the function used for detection
 *         .detectionparms: parameters used for detection  
 *         .detectiondate: date detection was run  
+Struct fields (optional):
+*           idx:
+*             .states a [t x 1] vector giving the state at each point in time
+*             .timestamps [t x 1] vector of times for each timepjoint in idx.states
+*             .statenames {Nstates} cell array for the name of each state
 
 # MANIPULATION
 A file format for storing experimental manipulations. A .manipulation.mat file has within it a single struct: manipulationName. 
