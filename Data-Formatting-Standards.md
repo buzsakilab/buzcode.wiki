@@ -81,6 +81,7 @@ Optional struct fields:
 *   ElecGp: {1×13 cell}    (only for backwards compatibility, redundant with .spikeGroups)
 *   nElecGps: 13           (only for backwards compatibility, redundant with .spikeGroups)
 *   SampleTime: 50
+*   LFPLoPassFreq
 
 
 # POPINFO
