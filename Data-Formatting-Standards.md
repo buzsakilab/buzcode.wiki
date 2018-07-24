@@ -1,7 +1,6 @@
 **General**: Data for analysis are stored and manipulated as structures, which contain all relevant information necessary to work with that data and are in .mat files, in which commonly used data types have a standardized format as outlined in this document.
 
-All files pertaining to a given recording should be in a single self-contained folder called baseName.  
-For example, /recording7/recording7.ripples.events.mat will be a file containing information about ripples from recording7, in the .events format.  
+All files pertaining to a given recording should be in a single self-contained folder called baseName. For example, /recording7/recording7.ripples.events.mat will be a file containing information about ripples from recording7, in the .events format.  
 
 As you (inevitably) run into data types that don't really fit into any of these boxes, please consult the #code-development channel at buzsakilab.slack.com/messages/code-development/, and add the necessary format/standards.
 
