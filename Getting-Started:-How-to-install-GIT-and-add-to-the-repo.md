@@ -20,7 +20,7 @@ Check out the [git tutorials](https://guides.github.com)!
 3) Select the folder on your machine where you want to keep your local copy of the repository. (NOT IN DROPBOX!)
 
 **If on windows:**  
-1) Figure it out and fill in the wiki with the instructions
+1) Figure it out and fill in the wiki with the instructions (will most likely be similar to mac)
 
 
 # 2) GET THE BUZCODE REPO (code package)  
@@ -58,7 +58,7 @@ In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click
 
 `git merge upstream/master`
 
-**If on mac:**  
+**If on mac/windows:**  
 1) In the git desktop app, click Update from buzsakilab/master
 2) Click Sync
 3) Celebrate!
