@@ -7,9 +7,9 @@ As you (inevitably) run into data types that don't really fit into any of these 
 **Table of Contents: Mat**
 - [ANIMAL METADATA](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#animal-metadata)
 - [SESSION INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#session-info)
-- [POPINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#popinfo)
-- [CELLINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#cellinfo)
-- [CHANNELINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#channelinfo)
+- [CELL INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#cellinfo)
+- [POP INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#popinfo)
+- [CHANNEL INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#channelinfo)
 - [LFP](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#lfp)
 - [EVENTS](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#events)
 - [STATES](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#states)
@@ -52,7 +52,7 @@ Information about the implant and implanted animal/brain.
 
 
 # SESSION INFO
-This structure will contain information that is specific for a given session. Most information can be extracted from 'basename.xml' using [LoadParameters.m](https://github.com/buzsakilab/buzcode/blob/master/externalPackages/FMAToolbox/IO/LoadParameters.m).  The **.depth** field are NOT generated using LoadParameters and must either be entered manually or with another function.
+This structure will contain information that is specific for a given session. Most information can be extracted from 'baseName.xml' using [LoadParameters.m](https://github.com/buzsakilab/buzcode/blob/master/externalPackages/FMAToolbox/IO/LoadParameters.m).  The **.depth** field are NOT generated using LoadParameters and must either be entered manually or with another function.
 Note: **regions** can be added to the .xml using the [regions plugin](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/metadata/regions.xml), **badchannels** can be added to the .xml with the [badchannels plugin](https://github.com/buzsakilab/buzcode/blob/master/preprocessing/metadata/badchannels.xml). OR both can be added using bz_getSessionInfo(basePath,'editGUI’,true).  (BETA, please improve!)
 
 
@@ -85,20 +85,7 @@ Optional struct fields:
 *   SampleTime: 50
 *   LFPLoPassFreq
 
-
-# POPINFO
-A .popinfo.mat is a file format for storing info about a population of neurons.  This can be used to store data/results for population decoding methods.
-**File naming format**: fbasename.popinfoName.popinfo.mat 
-
-Struct Fields (Required):
-* UID - list of UIDs for the cells in the population
-* sessionName
-* region
-Example Struct fields:
-* results: Matlab table with decoding results
-
-
-# CELLINFO
+# CELL INFO
 A .cellinfo.mat is a file format for storing info about recorded units.  
 For example, connectivity.cellinfo.mat, celltype.cellinfo.mat. One very common cellinfo.mat file is baseName.spikes.cellinfo.mat.  
 **File naming format**: baseName.cellinfoName.cellinfo.mat  
@@ -129,7 +116,18 @@ Example Struct fields:
 * RippleModulation: Ratio of ripple firing rate to baseline firing rate
 * So many others... we can think of this as something each user can add to - ie theta modulation depth etc etc
 
-# CHANNELINFO
+# POP INFO
+A .popinfo.mat is a file format for storing info about a population of neurons.  This can be used to store data/results for population decoding methods.
+**File naming format**: baseName.popinfoName.popinfo.mat 
+
+Struct Fields (Required):
+* UID - list of UIDs for the cells in the population
+* sessionName
+* region
+Example Struct fields:
+* results: Matlab table with decoding results
+
+# CHANNEL INFO
 A .channelinfo.mat is a file format for storing info about recorded channels. For example, rippleCorrelogram.channelinfo.mat, CSD.channelinfo.mat. 
 
 **File naming format**: baseName.channelinfoName.channelinfo.mat  
@@ -146,7 +144,7 @@ Struct Fields (Required with asterisk):
 The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file, a la neuroscope. This file has the LFP data for every channel in the recording, and channels are 0-indexed.  LFP can be loaded into a buzcode lfp structure in matlab using the I/O function bz_GetLFP.
 
 An additional .lfp.mat file format is also available for storage processed LFP data or LFP from select channels.  For example, one could store the wavelet spectrum or store a copy of a single channel commonly used for analyses with artifacts removed. The .lfp.mat has within it a single struct called lfpprocessName.   
-**File naming format**: fbaseName.lfpprocessName.lfp.mat  
+**File naming format**: baseName.lfpprocessName.lfp.mat  
 (eg. '/recording1/recording1.CA1Wavelets.lfp.mat')  
 
 Struct fields (required):
@@ -163,7 +161,7 @@ Struct fields (optional):
 
 # EVENTS
 An .events.mat is a file format for storing times and info about detected events. An .events.mat file has within it a single struct: eventsName.   
-**File naming format**: fbasename.eventName.events.mat  
+**File naming format**: baseName.eventName.events.mat  
 _Functions for detection and creation of .events.mats can be found here_: [detectors] (https://github.com/buzsakilab/buzcode/tree/master/detectors/eventDetection)  
 
 
@@ -185,7 +183,7 @@ Struct fields (required):
 
 # STATES
 A data format for holding multiple temporal states with starts and stops. A .states.mat file has within it a single struct: statetypeName.  Examples might be sleep/wake states, behavioral states....  
-**File naming format**: basename.statetypeName.states.mat  
+**File naming format**: baseName.statetypeName.states.mat  
 
 Struct fields (required):  
 *           ints: a structure containing stop/start times for each state. 
@@ -203,7 +201,7 @@ Struct fields (optional):
 
 # MANIPULATION
 A file format for storing experimental manipulations. A .manipulation.mat file has within it a single struct: manipulationName. 
-**File naming format**: fbasename.manipulationName.manipulation.mat  
+**File naming format**: baseName.manipulationName.manipulation.mat  
 
 *        timestamps: a [Nt x 1] vector of timestamps that correspond to manipulation time
 *        data: a [Nt x Nd] matrix containing the corresponding manipulation value (i.e. magnitude) at each timestamp. Can have multiple columns for multiple types of co-occuring manipulation. Manipulations that don't correspond to the same timestamps should have separate manipulation.mat files
@@ -212,7 +210,7 @@ A file format for storing experimental manipulations. A .manipulation.mat file h
 # BEHAVIOR
 A data format for storing behavioral data. A .behavior.mat file contains a single struct: behaviorName. The behaviorName struct contains a description of the behavior, time series of important aspects of behavior (i.e. position, head direction), and can also contain relevant behavioral events.
 Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds, and time 0 should be aligned to the start of the dat file.  
-**File naming format**: fbasename.behaviordataName.behavior.mat
+**File naming format**: baseName.behaviordataName.behavior.mat
 
 Required fields:
 *   timestamps: array of timestamps that match the data subfields (in seconds) 
