@@ -9,6 +9,7 @@ As you (inevitably) run into data types that don't really fit into any of these 
 - [SESSION INFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#session-info)
 - [POPINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#popinfo)
 - [CELLINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#cellinfo)
+- [CHANNELINFO](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#channelinfo)
 - [LFP](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#lfp)
 - [EVENTS](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#events)
 - [STATES](https://github.com/buzsakilab/buzcode/wiki/Data-Formatting-Standards#states)
@@ -128,7 +129,18 @@ Example Struct fields:
 * RippleModulation: Ratio of ripple firing rate to baseline firing rate
 * So many others... we can think of this as something each user can add to - ie theta modulation depth etc etc
 
+# CHANNELINFO
+A .channelinfo.mat is a file format for storing info about recorded channels. For example, rippleCorrelogram.channelinfo.mat, CSD.channelinfo.mat. 
 
+**File naming format**: baseName.channelinfoName.channelinfo.mat  
+
+Struct Fields (Required with asterisk):
+* channels *
+* sessionName *
+* x_bins
+* eventName 
+* processingfunction
+* processingParameters
 
 # LFP
 The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file, a la neuroscope. This file has the LFP data for every channel in the recording, and channels are 0-indexed.  LFP can be loaded into a buzcode lfp structure in matlab using the I/O function bz_GetLFP.
@@ -173,7 +185,7 @@ Struct fields (required):
 
 # STATES
 A data format for holding multiple temporal states with starts and stops. A .states.mat file has within it a single struct: statetypeName.  Examples might be sleep/wake states, behavioral states....  
-**File naming format**: fbasename.statetypeName.states.mat  
+**File naming format**: basename.statetypeName.states.mat  
 
 Struct fields (required):  
 *           ints: a structure containing stop/start times for each state. 
@@ -199,7 +211,7 @@ A file format for storing experimental manipulations. A .manipulation.mat file h
 
 # BEHAVIOR
 A data format for storing behavioral data. A .behavior.mat file contains a single struct: behaviorName. The behaviorName struct contains a description of the behavior, time series of important aspects of behavior (i.e. position, head direction), and can also contain relevant behavioral events.
-Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds, and time 0 should be aligned to the start of the LFP file.  
+Note: care needs to be taken to insure we are storing time data well, i.e. that things align between physiology and behavior. If possible, all time measures should be in units of seconds, and time 0 should be aligned to the start of the dat file.  
 **File naming format**: fbasename.behaviordataName.behavior.mat
 
 Required fields:
