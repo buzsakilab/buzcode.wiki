@@ -132,9 +132,9 @@ A .channelinfo.mat is a file format for storing info about recorded channels. Fo
 
 **File naming format**: baseName.channelinfoName.channelinfo.mat  
 
-Struct Fields (Required with asterisk):
-* channels *
-* sessionName *
+Struct Fields:
+* channels
+* sessionName
 * x_bins
 * eventName 
 * processingfunction
