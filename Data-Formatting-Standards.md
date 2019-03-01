@@ -128,7 +128,7 @@ Example Struct fields:
 * results: Matlab table with decoding results
 
 # CHANNEL INFO
-A .channelinfo.mat is a file format for storing info about recorded channels. For example, rippleCorrelogram.channelinfo.mat, CSD.channelinfo.mat, ElectrodeImpedanceMeasures.channelinfo.mat. 
+A .channelinfo.mat is a file format for storing info about recorded channels. For example, rippleCorrelogram.channelinfo.mat, csd.channelinfo.mat, electrodeImpedanceMeasures.channelinfo.mat. 
 
 **File naming format**: baseName.channelinfoName.channelinfo.mat  
 
