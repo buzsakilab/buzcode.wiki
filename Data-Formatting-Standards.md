@@ -132,13 +132,20 @@ A .channelinfo.mat is a file format for storing info about recorded channels. Fo
 
 **File naming format**: baseName.channelinfoName.channelinfo.mat  
 
-Struct Fields:
-* channels
-* sessionName
+Struct Fields (required):
+* chanID (0-indexed, matching neuroscope)
+* data   (the info about recorded channels, channels should be in the first dimension?)
+* baseName
+* detectorinfo: substructure with information about the detection method (fields below)
+*    .detectorname: name of the function used for detection
+*    .detectionparms: parameters used for detection  
+*    .detectiondate: date of detection
+
+(optional, depending on what is being stored):
 * x_bins
 * eventName 
-* processingfunction
-* processingParameters
+* timestamps
+
 
 # LFP
 The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file, a la neuroscope. This file has the LFP data for every channel in the recording, and channels are 0-indexed.  LFP can be loaded into a buzcode lfp structure in matlab using the I/O function bz_GetLFP.
