@@ -59,7 +59,7 @@ In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click
 `git merge upstream/master`
 
 **If on mac/windows:**  
-1) If you have your own dev branch on your fork, click Branch > Merge into current branch
+1) If you have your own dev branch on your fork, click Branch > Merge into current branch. Merge from upstream/dev.
 2) In the git desktop app, click Fetch origin
 3) Click Pull/Push
 4) Celebrate!
