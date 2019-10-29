@@ -35,7 +35,7 @@ Check out the [git tutorials](https://guides.github.com)!
 Make sure you have the [desktop app](https://desktop.github.com).  
 In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click the green button "Clone or download". Then click "Open in desktop"
 
-3) Make sure you keep your forked repository (yourname/buzcode) up to date with buzsakilab/buzcode, by following the instructions below regularly.
+3) I'd recommend making a dev branch on your fork (I call mine DLdev), which you can use to work on code before pull requesting it back to buzsakilab/dev. Make sure you keep your forked repository (yourname/buzcode) up to date with buzsakilab/buzcode, by following the instructions below regularly.
 
 # 3) HOW TO UPDATE YOUR FORKED REPO TO THE LATEST VERSION ON BUZSAKILAB/BUZCODE
 
@@ -59,9 +59,10 @@ In your forked repository (https://github.com/YOURGITHUBUSERNAME/buzcode), click
 `git merge upstream/master`
 
 **If on mac/windows:**  
-1) In the git desktop app, click Update from buzsakilab/master
-2) Click Sync
-3) Celebrate!
+1) If you have your own dev branch on your fork, click Branch > Merge into current branch
+2) In the git desktop app, click Fetch origin
+3) Click Pull/Push
+4) Celebrate!
 
 # 4) IF YOU WANT TO MAKE CHANGES TO CODE IN THE BUZSAKILAB REPO  
 Before making any changes, make sure you have the most recent version of buzcode (follow #3 above)!!!
